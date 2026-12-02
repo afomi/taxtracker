@@ -1376,7 +1376,7 @@
     },
     "authority": {
       "citation": "Cal. Rev. & Tax. Code §6201 et seq. (Sales and Use Tax Law)",
-      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6201"
+      "url": "https://cdtfa.ca.gov/lawguides/vol1/sutl/6201.html"
     },
     "data_status": "partial",
     "effective": {},
@@ -1388,10 +1388,10 @@
       "state_abbr": "CA"
     },
     "name": "Use Tax",
-    "notes": "The companion to the sales tax, owed on purchases from a retailer for storage, use or consumption in California. The 7.25% statewide base rate is the sum of several state components and a 1.25% local component. District taxes of 0.10% to 2.00% may apply on top, depending on location. Revenue collected has not yet been sourced.",
+    "notes": "The companion to sales tax, owed on purchases from a retailer for storage, use, or consumption in California. The 7.25% statewide combined base includes state components and a 1.25% local component; it is not the rate of a single state levy. One or more district taxes may apply on top, depending on location.\n\nBeginning January 1, 2027, SB 122 (Stats. 2026, ch. 23) extends sales and use tax to digital products through Revenue and Taxation Code sections 6016 and 6016.1. The definition covers prewritten software delivered on storage media, electronically, or by remote access, including SaaS. It excludes digital assets, audio works, audiovisual works, books, digital infrastructure as defined in the law, video games, and visual works. The retailer guide describes exemptions for custom software and qualifying services involving human effort; the service exemption does not cover access to the provider's prewritten cloud software. This is a change to the taxable base, not a separate digital-products tax added on top of ordinary sales and use tax.\n\nThe applicable combined rate depends on location. CDTFA's schedule operative January 1, 2027 lists Vacaville at 8.125% and Lancaster and Palmdale at 11.75%. These are combined rates, not additional rates of this record. For remote digital sales, the purchaser's known California address determines local and district allocation under the statutory address hierarchy; billing address has first priority. Revenue collected, administration costs, and actual expenditure attribution have not been sourced. The existing use tax remains active; January 1, 2027 is the operative date of the digital-products expansion, not the start of the whole tax.",
     "rates": [
       {
-        "applies_to": "the sales price of tangible personal property stored, used or consumed in California (statewide base rate)",
+        "applies_to": "the sales price of taxable property stored, used, or consumed in California (combined statewide base including state and local components; district taxes are additional); digital-products expansion operative January 1, 2027",
         "cap": null,
         "kind": "percent",
         "value": 7.25
@@ -1406,13 +1406,33 @@
         "url": "https://cdtfa.ca.gov/taxes-and-fees/sut-rates-description.htm"
       },
       {
-        "name": "Cal. Rev. & Tax. Code §6201",
-        "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=6201"
+        "name": "Defined in: Cal. Rev. & Tax. Code §6201 — use-tax imposition",
+        "url": "https://cdtfa.ca.gov/lawguides/vol1/sutl/6201.html"
+      },
+      {
+        "name": "Digital-products expansion: Cal. Rev. & Tax. Code §6016, text operative January 1, 2027",
+        "url": "https://cdtfa.ca.gov/lawguides/vol1/sutl/6016.html"
+      },
+      {
+        "name": "Digital-product definition and exclusions: Cal. Rev. & Tax. Code §6016.1, operative January 1, 2027",
+        "url": "https://cdtfa.ca.gov/lawguides/vol1/sutl/6016-1.html"
+      },
+      {
+        "name": "CDTFA — Tax Guide for Retailers and Purchasers of Digital Products, January 1, 2027 expansion under SB 122",
+        "url": "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+      },
+      {
+        "name": "CDTFA digital-products retailer guide — exemptions and local/district allocation",
+        "url": "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/retailers.htm"
+      },
+      {
+        "name": "CDTFA-95 — Combined sales and use tax rates by county and city, operative January 1, 2027 (Vacaville: PDF p. 3; Lancaster/Palmdale: PDF p. 1)",
+        "url": "https://cdtfa.ca.gov/taxes-and-fees/TaxRatesbyCountyandCity.pdf"
       }
     ],
     "status": "active",
     "type": "use",
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-01"
   },
   {
     "agency": {
