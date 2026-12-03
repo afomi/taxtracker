@@ -18,6 +18,13 @@ The glossary at `/taxes/text/` is a wall of type names, not this inventory.
 
 ## Now
 
+**Active: a repeatable coverage program (2026-12-02).**
+The working method is [product-cycle/COVERAGE_STRATEGY.md](product-cycle/COVERAGE_STRATEGY.md): maintain a broad discovery queue, then reconcile bounded jurisdiction batches against official indexes and follow their money over subsequent reporting periods. Identification, legislation, collections, administration cost and expenditure coverage are measured independently.
+
+The first [Solano November 2026 measure review](research/solano-2026-11-03.md) accounts for all 11 local measures in the official notice, correction and election index: nine tax/bond questions and two governance questions. Eight of nine revenue measures have complete defining instruments opened; eight have resolved certified outcomes. Winters Measure B still needs Yolo certification evidence, and Vacaville Measure V's opened county PDF omits the ordinance attachment. Benicia Measure Z won a majority but cannot operate because companion Measure Y failed. This is completeness against the named election indexes, not every charge in the county. The machine-readable register is `_data/coverage/solano-2026-11-03.json`; it does not promote failed or contingent proposals into active taxes.
+
+Next concrete tasks: retrieve V's missing Exhibit A, establish B's full certification, confirm implementation dates for approved O/P/X, then obtain collector actuals and attributable costs as those periods are reported. Dates of financial publications remain unknown unless sourced. Keep the business-license administration and property-tax apportionment gaps below open. Twelve existing Vacaville/Solano records now have verified Jurisdictional identity joins.
+
 **Thread: one place, three documents, a picture of the stack.**
 Vacaville is the first place.
 The method is [SOURCE_DOCUMENTS.md](SOURCE_DOCUMENTS.md) (also `/how-it-works/source-documents/`): every active tax gets a defining document, a collections document, and an expenditures document.

@@ -117,8 +117,10 @@
     },
     "id": "vacaville-business-license-tax",
     "jurisdiction": {
+      "jurisdictional_id": 70118,
       "level": "city",
       "name": "Vacaville",
+      "ocd_id": "ocd-division/country:us/state:ca/place:vacaville",
       "slug": "vacaville",
       "state_abbr": "CA"
     },
@@ -320,8 +322,10 @@
     },
     "id": "vacaville-combined-sales-and-use-tax",
     "jurisdiction": {
+      "jurisdictional_id": 70118,
       "level": "city",
       "name": "Vacaville",
+      "ocd_id": "ocd-division/country:us/state:ca/place:vacaville",
       "slug": "vacaville",
       "state_abbr": "CA"
     },
@@ -376,8 +380,10 @@
     ],
     "id": "vacaville-community-services-and-facilities-tax",
     "jurisdiction": {
+      "jurisdictional_id": 70118,
       "level": "city",
       "name": "Vacaville",
+      "ocd_id": "ocd-division/country:us/state:ca/place:vacaville",
       "slug": "vacaville",
       "state_abbr": "CA"
     },
@@ -475,8 +481,10 @@
     "effective": {},
     "id": "vacaville-real-property-transfer-tax",
     "jurisdiction": {
+      "jurisdictional_id": 70118,
       "level": "city",
       "name": "Vacaville",
+      "ocd_id": "ocd-division/country:us/state:ca/place:vacaville",
       "slug": "vacaville",
       "state_abbr": "CA"
     },
@@ -525,8 +533,10 @@
     ],
     "id": "vacaville-transactions-and-use-tax",
     "jurisdiction": {
+      "jurisdictional_id": 70118,
       "level": "city",
       "name": "Vacaville",
+      "ocd_id": "ocd-division/country:us/state:ca/place:vacaville",
       "slug": "vacaville",
       "state_abbr": "CA"
     },
@@ -566,8 +576,10 @@
     "effective": {},
     "id": "vacaville-lodging-tax",
     "jurisdiction": {
+      "jurisdictional_id": 70118,
       "level": "city",
       "name": "Vacaville",
+      "ocd_id": "ocd-division/country:us/state:ca/place:vacaville",
       "slug": "vacaville",
       "state_abbr": "CA"
     },
@@ -609,8 +621,10 @@
     },
     "id": "vacaville-uniform-local-sales-and-use-tax",
     "jurisdiction": {
+      "jurisdictional_id": 70118,
       "level": "city",
       "name": "Vacaville",
+      "ocd_id": "ocd-division/country:us/state:ca/place:vacaville",
       "slug": "vacaville",
       "state_abbr": "CA"
     },
@@ -955,8 +969,10 @@
     },
     "id": "solano-property-tax",
     "jurisdiction": {
+      "jurisdictional_id": 2532,
       "level": "county",
       "name": "Solano County",
+      "ocd_id": "ocd-division/country:us/state:ca/county:solano",
       "slug": "solano",
       "state_abbr": "CA"
     },
@@ -1024,8 +1040,10 @@
     "effective": {},
     "id": "solano-lodging-tax",
     "jurisdiction": {
+      "jurisdictional_id": 2532,
       "level": "county",
       "name": "Solano County",
+      "ocd_id": "ocd-division/country:us/state:ca/county:solano",
       "slug": "solano",
       "state_abbr": "CA"
     },
@@ -1072,8 +1090,10 @@
     },
     "id": "solano-county-ca-cannabis-business-tax",
     "jurisdiction": {
+      "jurisdictional_id": 2532,
       "level": "county",
       "name": "Solano County, CA",
+      "ocd_id": "ocd-division/country:us/state:ca/county:solano",
       "slug": "solano-county-ca",
       "state_abbr": "CA"
     },
@@ -1124,8 +1144,10 @@
     },
     "id": "solano-county-ca-documentary-transfer-tax",
     "jurisdiction": {
+      "jurisdictional_id": 2532,
       "level": "county",
       "name": "Solano County, CA",
+      "ocd_id": "ocd-division/country:us/state:ca/county:solano",
       "slug": "solano-county-ca",
       "state_abbr": "CA"
     },
@@ -1172,8 +1194,10 @@
     },
     "id": "solano-county-ca-library-transactions-and-use-tax",
     "jurisdiction": {
+      "jurisdictional_id": 2532,
       "level": "county",
       "name": "Solano County, CA",
+      "ocd_id": "ocd-division/country:us/state:ca/county:solano",
       "slug": "solano-county-ca",
       "state_abbr": "CA"
     },

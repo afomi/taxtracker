@@ -11,8 +11,10 @@
   "effective": {},
   "id": "solano-lodging-tax",
   "jurisdiction": {
+    "jurisdictional_id": 2532,
     "level": "county",
     "name": "Solano County",
+    "ocd_id": "ocd-division/country:us/state:ca/county:solano",
     "slug": "solano",
     "state_abbr": "CA"
   },

@@ -25,3 +25,13 @@ Run `/gather-tax "<jurisdiction>" "<tax>"`. The skill in `.claude/skills/gather-
 
 ### No PR? File an issue
 Use the “New tax” issue template; maintainers will convert it to JSON.
+
+## Review an election batch
+
+Follow [the coverage strategy](product-cycle/COVERAGE_STRATEGY.md) and use the [Solano November 2026 review](research/solano-2026-11-03.md) as the first example. Election research belongs in `_data/coverage/`, separately from active tax records. Account for every measure in a declared official index, including excluded governance questions, failed proposals, amendments, renewals and bonds. Record corrections and cross-county result limits.
+
+Open the complete legal instrument and its attachments. Keep ballot approval separate from legal operation, and retain dependencies between measures. Actual collections, administration costs and expenditures need their own period, scope and sources; an election revenue estimate cannot fill them. Verify jurisdiction identities through Jurisdictional before supplying `jurisdictional_id` or `ocd_id`.
+
+Run `npm run build:coverage` to validate and regenerate the Markdown report and JSON download. Run `npm run validate:coverage` for a read-only check, and `node scripts/check-election-coverage.cjs` to exercise the validation guards. Commit the source register and its generated files together. CI checks both tax and election data before deployment.
+
+A useful correction identifies the measure, disputed field, exact document/page, and proposed value. A missing document or known failed search is useful evidence too; record it without inventing a value or publication date. Contacting an outside organization requires explicit authorization.

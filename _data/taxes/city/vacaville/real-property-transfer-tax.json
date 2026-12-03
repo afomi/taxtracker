@@ -11,8 +11,10 @@
   "effective": {},
   "id": "vacaville-real-property-transfer-tax",
   "jurisdiction": {
+    "jurisdictional_id": 70118,
     "level": "city",
     "name": "Vacaville",
+    "ocd_id": "ocd-division/country:us/state:ca/place:vacaville",
     "slug": "vacaville",
     "state_abbr": "CA"
   },

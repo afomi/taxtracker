@@ -32,6 +32,11 @@ jobs:
         bundler-cache: true
     - name: Install Node dependencies
       run: npm ci
+    - name: Validate tax and election coverage data
+      run: |
+        npm run validate:data
+        npm run validate:coverage
+        node scripts/check-election-coverage.cjs
     - name: "Build Jekyll site"
       run: bundle exec jekyll build
       env:

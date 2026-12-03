@@ -71,6 +71,8 @@
     "jurisdiction": {
       "type":"object",
       "properties": {
+        "jurisdictional_id":{"type":["integer","null"],"minimum":1},
+        "ocd_id":{"type":["string","null"],"pattern":"^ocd-division/"},
         "level":{"type":"string"},
         "name":{"type":"string"},
         "slug":{"type":"string"},

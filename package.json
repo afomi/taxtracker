@@ -16,6 +16,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "build:data": "node lib/build-tax-data-file.cjs",
     "validate:data": "node lib/build-tax-data-file.cjs --check",
+    "build:coverage": "node lib/build-election-coverage.cjs",
+    "validate:coverage": "node lib/build-election-coverage.cjs --check",
     "new:tax": "node lib/new-tax.cjs",
     "build:css": "npx @tailwindcss/cli -i ./assets/css/main.css -o ./assets/css/styles.css --minify",
     "watch:css": "npx @tailwindcss/cli -i ./assets/css/main.css -o ./assets/css/styles.css --watch",

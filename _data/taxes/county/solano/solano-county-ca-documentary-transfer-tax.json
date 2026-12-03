@@ -14,8 +14,10 @@
   },
   "id": "solano-county-ca-documentary-transfer-tax",
   "jurisdiction": {
+    "jurisdictional_id": 2532,
     "level": "county",
     "name": "Solano County, CA",
+    "ocd_id": "ocd-division/country:us/state:ca/county:solano",
     "slug": "solano-county-ca",
     "state_abbr": "CA"
   },

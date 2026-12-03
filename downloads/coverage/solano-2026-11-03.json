@@ -1,0 +1,1095 @@
+{
+  "id": "solano-2026-11-03",
+  "election_date": "2026-11-03",
+  "reviewed_at": "2026-12-02",
+  "scope": "All 11 local measures listed in Solano County’s November 3, 2026 notice and election index, reconciled with the Benicia correction and certified county return. This includes cross-county school measures, failed proposals and enabling governance; it excludes statewide propositions and does not claim a baseline of every existing charge in Solano County.",
+  "denominator": {
+    "measure_ids": [
+      "solano-2026-11-03-measure-b",
+      "solano-2026-11-03-measure-e",
+      "solano-2026-11-03-measure-h",
+      "solano-2026-11-03-measure-o",
+      "solano-2026-11-03-measure-p",
+      "solano-2026-11-03-measure-q",
+      "solano-2026-11-03-measure-u",
+      "solano-2026-11-03-measure-v",
+      "solano-2026-11-03-measure-x",
+      "solano-2026-11-03-measure-y",
+      "solano-2026-11-03-measure-z"
+    ],
+    "method": "The August 5 notice and current official election index list B, E, H, O, P, Q, U, V, X, Y, Z. Every entry is retained. The corrected Benicia notice fixes mismatched headings in the original notice. Certified local result sections are reconciled against these 11 labels; Q and Y are classified governance, not counted as separate taxes.",
+    "limits": "Identification coverage is complete only against these declared local election indexes, checked December 2, 2026. It is not nationwide coverage, all government charges, all local ordinances, or complete financial tracing. Measure B’s derived two-county result remains unresolved pending Yolo certification evidence. Measure V’s ordinance attachment remains missing. No money has been inferred from forecasts or spending promises."
+  },
+  "sources": [
+    {
+      "name": "Solano official November 2026 election index",
+      "url": "https://www.solanocounty.gov/government/registrar-voters/current-election-information",
+      "retrieved_at": "2026-12-02",
+      "sha256": "19f1eb2cd16b842b24c463727c71e88ba6f11fb4f0b9687a9c9a170233c78ffd"
+    },
+    {
+      "name": "Notice of Measures, dated August 5, 2026",
+      "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Notice_of_Measures.pdf",
+      "retrieved_at": "2026-12-02",
+      "sha256": "3804b46a678811d1138ee7c46ea6a5e27037a3d87414016e0882467b611b295e"
+    },
+    {
+      "name": "Corrected Benicia notice: X business license; Y charter; Z transfer tax",
+      "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Corrected_Notice_of_Measures_Benicia_XYZ.pdf",
+      "retrieved_at": "2026-12-02",
+      "sha256": "249a44ecfb298808f8c0329a4505b8c090daf8604aac5d761492aa35d6a91f18"
+    },
+    {
+      "name": "Official certified Solano return, December 1, 2026; local measures PDF pp. 20–23",
+      "url": "https://content.solanocounty.gov/sites/default/files/2026-12/Official_Election_Results_with_Certificate_of_Results.pdf",
+      "retrieved_at": "2026-12-02",
+      "sha256": "5454f0a96fe3f8cbbfbfce2d5bc594a79cb2a7a220cf15e61332ea503aa85e9a"
+    }
+  ],
+  "measures": [
+    {
+      "id": "solano-2026-11-03-measure-b",
+      "measure": "B",
+      "jurisdiction": {
+        "name": "Winters Joint Unified School District",
+        "jurisdictional_id": 77651,
+        "ocd_id": "ocd-division/country:us/state:ca/county:yolo/school_district:winters_joint_unified"
+      },
+      "classification": "bond",
+      "change_types": [
+        "debt_authorization"
+      ],
+      "summary": "Proposed $29,900,000 school-facilities general obligation bond authorization, with an associated ad valorem debt-service levy if authorized and bonds issued. The tax-rate statement estimates an average $46 and a highest $49 per $100,000 of assessed value annually; these are nonbinding estimates, not fixed tax rates or actual receipts. Proposed proceeds would be restricted to school-facilities projects with oversight and audits.",
+      "legal": {
+        "citation": "Resolution 1243-26, §7 (55% vote), §12 (resolution effective on adoption), Exhibit B Full Ballot Text §§II–IV; Exhibit C Tax Rate Statement",
+        "completeness": "complete",
+        "sources": [
+          {
+            "name": "Resolution 1243-26 and full text — PDF p.1 resolution identity; p.4 §7 threshold and §12 resolution effective date; p.5 adoption; p.7 Exhibit B opening and accountability; p.12 Exhibit C estimates",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-07/Resolution_Winters_Joint_USD_Bond_Measure_B_REDACTED.pdf"
+          },
+          {
+            "name": "Yolo official Measure B full text, analysis, and tax rate statement — Full Ballot Text opening; §§II,III,IV; Tax Rate Statement items1–3",
+            "url": "https://www.yoloelections.org/415/Measure-B---Winters-Joint-Unified-School"
+          }
+        ],
+        "gap": null
+      },
+      "vote": {
+        "yes": 2005,
+        "no": 1810,
+        "scope": "whole_jurisdiction",
+        "certified": false,
+        "threshold": "55_percent",
+        "sources": [
+          {
+            "name": "Yolo official November 2026 result table — WINTERS JOINT UNIFIED SCHOOL DISTRICT Measure B",
+            "url": "https://www.yoloelections.org/DocumentCenter/View/633/Unofficial-election-results?bidId="
+          },
+          {
+            "name": "Solano certified November 2026 results — Printed p.19/PDF p.20, Measure B",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-12/Official_Election_Results_with_Certificate_of_Results.pdf#page=20"
+          }
+        ]
+      },
+      "ballot_outcome": "unresolved",
+      "implementation": {
+        "status": "unresolved",
+        "operative_date": null,
+        "sunset": null,
+        "depends_on": [],
+        "notes": "The full text establishes that the district spans Yolo and Solano. Combining the opened official Yolo component (1,825 yes / 1,581 no) with certified Solano (180 yes / 229 no) yields 2,005 / 1,810, or 52.56% yes, below 55%. Yolo’s result is labeled Official, but its certifying instrument was not opened. Keep final certification unresolved; no tax or bond implementation is established.",
+        "sources": []
+      },
+      "financial_followup": {
+        "collections": {
+          "status": "not_researched",
+          "amount": null,
+          "period": null,
+          "question": "Resolve full-jurisdiction certification before any bond issuance or tax promotion. What actual receipts are attributable to this measure, for which period and on what accounting basis?",
+          "next_document": "Official operative-date confirmation, then collector allocation statements and the receiving government’s actual revenue ledger",
+          "expected_date": null,
+          "sources": []
+        },
+        "administration_cost": {
+          "status": "not_researched",
+          "amount": null,
+          "period": null,
+          "question": "Resolve full-jurisdiction certification before any bond issuance or tax promotion. What actual collection and administration costs are attributable to this measure?",
+          "next_document": "Executed administration agreement, actual deductions and attributable expenditure/cost-allocation records",
+          "expected_date": null,
+          "sources": []
+        },
+        "expenditures": {
+          "status": "not_researched",
+          "amount": null,
+          "period": null,
+          "question": "Resolve full-jurisdiction certification before any bond issuance or tax promotion. Which receiving fund and actual expenditure records can be linked to these receipts without attributing pooled spending proportionally?",
+          "next_document": "Receiving fund ledger, transfer records, audited actual expenditure schedules and any measure-specific oversight report",
+          "expected_date": null,
+          "sources": []
+        }
+      },
+      "review_notes": [
+        "Yolo’s live result URL retains “Unofficial”; the opened report heading says Official, November 30, 2026. Official publication and evidence of certification are distinct.",
+        "The whole-district counts here are a derived aggregate of two county components, not a single district certificate. Obtain the Yolo canvass/certificate or district declaration before closing the outcome.",
+        "Resolution 1243-26 effective-on-adoption language orders the election; it does not make the proposed debt-service levy operative. Existing school bonds remain separate baseline candidates."
+      ]
+    },
+    {
+      "id": "solano-2026-11-03-measure-e",
+      "measure": "E",
+      "jurisdiction": {
+        "name": "Solano County",
+        "jurisdictional_id": 2532,
+        "ocd_id": "ocd-division/country:us/state:ca/county:solano"
+      },
+      "classification": "tax",
+      "change_types": [
+        "rate_change",
+        "base_change"
+      ],
+      "summary": "Proposed changes to the business-license tax in unincorporated Solano County: wind generation from $0.00003 to $0.00008 per kWh; new solar generation at $0.00008 per kWh; front-of-meter battery approved capacity at $1.50 per MWh per month, gas extraction at $0.30 per thousand cubic feet, and data-center floor area at $5 per square foot annually. Proposed CPI adjustments would begin January 1, 2028. This rejected proposal does not change existing rates.",
+      "legal": {
+        "citation": "Solano County Resolution 2026-164; proposed amendment to County Code ch. 11, art. XII, §§11-160–11-167",
+        "completeness": "complete",
+        "sources": [
+          {
+            "name": "Measure E -Solano County - Resolution — PDF pp. 1",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-07/Resolution_Solano_County_Measure_E_REDACTED.pdf#page=1"
+          },
+          {
+            "name": "Measure E - Solano County - Full Text — PDF pp. 1, 2, 3, 7, 8",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Measure_E_Tax_Ordinance_Full_Text.pdf#page=1"
+          },
+          {
+            "name": "Measure E - Solano County - Impartial Analysis — PDF pp. 1",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Measure_E_-_Impartial_Analysis_ordinance_for_commercial_energy_production_facilities_business_license_tax.pdf#page=1"
+          }
+        ],
+        "gap": null
+      },
+      "vote": {
+        "yes": 55530,
+        "no": 91809,
+        "scope": "whole_jurisdiction",
+        "certified": true,
+        "threshold": "majority",
+        "sources": [
+          {
+            "name": "Certified results — PDF pp. 21",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-12/Official_Election_Results_with_Certificate_of_Results.pdf#page=21"
+          }
+        ]
+      },
+      "ballot_outcome": "rejected",
+      "implementation": {
+        "status": "not_enacted",
+        "operative_date": null,
+        "sunset": null,
+        "depends_on": [],
+        "notes": "The proposal was rejected. Its proposed January 1, 2027 date is not an operative date. Existing levies require separate baseline and financial review.",
+        "sources": []
+      },
+      "financial_followup": {
+        "collections": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "administration_cost": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "expenditures": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        }
+      },
+      "review_notes": [
+        "Proposal was defeated: do not activate the proposed rates or create new active levies from it.",
+        "Existing wind tax remains a separate baseline research candidate; the opened analysis identifies $0.00003/kWh but collection and cost totals were not opened.",
+        "Existing business-tax collections, administration costs, and actual expenditures remain undocumented here."
+      ]
+    },
+    {
+      "id": "solano-2026-11-03-measure-h",
+      "measure": "H",
+      "jurisdiction": {
+        "name": "Solano County",
+        "jurisdictional_id": 2532,
+        "ocd_id": "ocd-division/country:us/state:ca/county:solano"
+      },
+      "classification": "tax",
+      "change_types": [
+        "rate_change"
+      ],
+      "summary": "Proposed increase of the transient occupancy tax in unincorporated Solano County from 5% to 12% of lodging rent. It was rejected; the continuing 5% levy and its actual collections remain a separate baseline record.",
+      "legal": {
+        "citation": "Solano County Resolution 2026-150; proposed County Code ch. 11 art. II, §11-21",
+        "completeness": "complete",
+        "sources": [
+          {
+            "name": "Measure H - Solano County - Resolution & Full Text — PDF pp. 1, 3, 5, 12",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-07/Resolution_Solano_County_Measure_H_REDACTED.pdf#page=1"
+          },
+          {
+            "name": "Measure H - Solano County - Impartial Analysis — PDF pp. 1",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Measure_H.Impartial_Analysis.Transient_Occupancy_Tax.2026.pdf#page=1"
+          }
+        ],
+        "gap": null
+      },
+      "vote": {
+        "yes": 52604,
+        "no": 95749,
+        "scope": "whole_jurisdiction",
+        "certified": true,
+        "threshold": "majority",
+        "sources": [
+          {
+            "name": "Certified results — PDF pp. 21",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-12/Official_Election_Results_with_Certificate_of_Results.pdf#page=21"
+          }
+        ]
+      },
+      "ballot_outcome": "rejected",
+      "implementation": {
+        "status": "not_enacted",
+        "operative_date": null,
+        "sunset": null,
+        "depends_on": [],
+        "notes": "The proposal was rejected. Its proposed January 1, 2027 date is not an operative date. Existing levies require separate baseline and financial review.",
+        "sources": []
+      },
+      "financial_followup": {
+        "collections": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "administration_cost": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "expenditures": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        }
+      },
+      "review_notes": [
+        "Increase failed; do not replace the existing 5% record with 12%.",
+        "Actual revenues, administration costs, and spending for the continuing existing tax remain separate baseline gaps."
+      ]
+    },
+    {
+      "id": "solano-2026-11-03-measure-o",
+      "measure": "O",
+      "jurisdiction": {
+        "name": "Rio Vista",
+        "jurisdictional_id": 64989,
+        "ocd_id": "ocd-division/country:us/state:ca/place:rio_vista"
+      },
+      "classification": "tax",
+      "change_types": [
+        "renewal"
+      ],
+      "summary": "Approved three-year extension of Rio Vista’s existing 0.75% transactions and use tax. The rate is this city levy alone. The measure provides unrestricted general governmental revenue, not a legally earmarked allocation to particular services.",
+      "legal": {
+        "citation": "Rio Vista Resolution 2026-033 (adopted June 2, 2026), Exhibit A, Ordinance 004-2026, §§2,5,7,16",
+        "completeness": "complete",
+        "sources": [
+          {
+            "name": "Measure O - City of Rio Vista - Resolution & Full Text — PDF pp. 1, 2, 4, 5, 6, 7, 11",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-07/Resolution_City_of_Rio_Vista_Measure_O_Extension_REDACTED.pdf#page=1"
+          },
+          {
+            "name": "Measure O - City of Rio Vista - Impartial Analysis — PDF pp. 1",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Rio_Vista_City_Attorney_Impartial_Analysis_Measure_O_Redacted.pdf#page=1"
+          }
+        ],
+        "gap": null
+      },
+      "vote": {
+        "yes": 3587,
+        "no": 2002,
+        "scope": "whole_jurisdiction",
+        "certified": true,
+        "threshold": "majority",
+        "sources": [
+          {
+            "name": "Certified results — PDF pp. 21",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-12/Official_Election_Results_with_Certificate_of_Results.pdf#page=21"
+          }
+        ]
+      },
+      "ballot_outcome": "approved",
+      "implementation": {
+        "status": "awaiting_operation",
+        "operative_date": "2027-04-01",
+        "sunset": "Three years from the operative date; stated last day March 31, 2030, if April 1, 2027 operation is confirmed.",
+        "depends_on": [],
+        "notes": "Ordinance 004-2026 states April 1, 2027, but section 4 postpones operation to the first calendar quarter following CDTFA contract execution if the contract is not executed in time. Execution has not been verified. Resolution describes the last day as March 31, 2030; ordinance section 16 says three years after the operative date. Confirm delayed-contract interaction before treating the sunset as fixed.",
+        "sources": [
+          {
+            "name": "Measure O - City of Rio Vista - Resolution & Full Text — PDF pp. 1, 2, 4, 5, 6, 7, 11",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-07/Resolution_City_of_Rio_Vista_Measure_O_Extension_REDACTED.pdf#page=1"
+          },
+          {
+            "name": "Measure O - City of Rio Vista - Impartial Analysis — PDF pp. 1",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Rio_Vista_City_Attorney_Impartial_Analysis_Measure_O_Redacted.pdf#page=1"
+          },
+          {
+            "name": "CDTFA January 2027 change explanation checked December 2, 2026 — collection start not established",
+            "url": "https://cdtfa.ca.gov/taxes-and-fees/explanationoftaxratechanges.htm"
+          },
+          {
+            "name": "CDTFA L-1048 January 2027 notice checked December 2, 2026 — collection start not established",
+            "url": "https://cdtfa.ca.gov/formspubs/L1048.pdf"
+          },
+          {
+            "name": "CDTFA-823 revision 18, October 1, 2026, p. 13 — predates election",
+            "url": "https://cdtfa.ca.gov/formspubs/cdtfa823.pdf#page=13"
+          }
+        ]
+      },
+      "financial_followup": {
+        "collections": {
+          "status": "not_researched",
+          "amount": null,
+          "period": null,
+          "question": "What actual receipts are attributable to this measure, for which period and on what accounting basis?",
+          "next_document": "Official operative-date confirmation, then collector allocation statements and the receiving government’s actual revenue ledger",
+          "expected_date": null,
+          "sources": []
+        },
+        "administration_cost": {
+          "status": "not_researched",
+          "amount": null,
+          "period": null,
+          "question": "What actual collection and administration costs are attributable to this measure?",
+          "next_document": "Executed administration agreement, actual deductions and attributable expenditure/cost-allocation records",
+          "expected_date": null,
+          "sources": []
+        },
+        "expenditures": {
+          "status": "not_researched",
+          "amount": null,
+          "period": null,
+          "question": "Which receiving fund and actual expenditure records can be linked to these receipts without attributing pooled spending proportionally?",
+          "next_document": "Receiving fund ledger, transfer records, audited actual expenditure schedules and any measure-specific oversight report",
+          "expected_date": null,
+          "sources": []
+        }
+      },
+      "review_notes": [
+        "Voter-approved extension has future operative date; actual receipts under the renewal have not been documented.",
+        "CDTFA administration contract execution and cost/fee deductions were not opened.",
+        "General Fund destination does not attribute spending of these receipts to specific services.",
+        "Checked December 2, 2026: CDTFA’s January 1, 2027 change explanation and L-1048 did not establish this measure’s collection start. CDTFA-823 revision 18 (effective October 1, 2026), p. 13, predates the election. These negative searches do not establish nonoperation; city/CDTFA implementation confirmation remains necessary."
+      ]
+    },
+    {
+      "id": "solano-2026-11-03-measure-p",
+      "measure": "P",
+      "jurisdiction": {
+        "name": "Fairfield",
+        "jurisdictional_id": 49599,
+        "ocd_id": "ocd-division/country:us/state:ca/place:fairfield"
+      },
+      "classification": "tax",
+      "change_types": [
+        "rate_change",
+        "renewal"
+      ],
+      "summary": "Approved amendment of Fairfield’s city transactions and use tax from 1% to 2%, removing its March 31, 2033 sunset. This is the city levy, not the combined state/local rate. The text provides a Council reduction contingency if the full increase is invalidated; no such action has been verified.",
+      "legal": {
+        "citation": "Fairfield Resolution 2026-159, Exhibit A, amending Municipal Code ch. 18 art. VII §§18.74,18.76,18.86",
+        "completeness": "complete",
+        "sources": [
+          {
+            "name": "Measure P - City of Fairfield - Resolution — PDF pp. 1",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-07/Resolution_City_of_Fairfield_Measure_P_REDACTED.pdf#page=1"
+          },
+          {
+            "name": "Measure P - City of Fairfield - Full Text — PDF pp. 1, 2",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-07/Resolution_City_of_Fairfield_Measure_P_Exhibit_A.pdf#page=1"
+          },
+          {
+            "name": "Measure P - City of Fairfield - Impartial Analysis — PDF pp. 1",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Fairfield_-_Final_Impartial_Analysis__Measure_P_-_Sales_Tax_Measure_.pdf#page=1"
+          }
+        ],
+        "gap": null
+      },
+      "vote": {
+        "yes": 18653,
+        "no": 17477,
+        "scope": "whole_jurisdiction",
+        "certified": true,
+        "threshold": "majority",
+        "sources": [
+          {
+            "name": "Certified results — PDF pp. 22",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-12/Official_Election_Results_with_Certificate_of_Results.pdf#page=22"
+          }
+        ]
+      },
+      "ballot_outcome": "approved",
+      "implementation": {
+        "status": "awaiting_operation",
+        "operative_date": null,
+        "sunset": "Until repealed by city voters; previous March 31, 2033 sunset deleted.",
+        "depends_on": [],
+        "notes": "The amendment says legally effective immediately upon voter approval. That does not establish the calendar start of the increased rate’s collection. No operative collection date was established in the opened amendment. Obtain city/CDTFA implementation confirmation and final signed ordinance; Exhibit A’s ordinance number is blank.",
+        "sources": [
+          {
+            "name": "Measure P - City of Fairfield - Resolution — PDF pp. 1",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-07/Resolution_City_of_Fairfield_Measure_P_REDACTED.pdf#page=1"
+          },
+          {
+            "name": "Measure P - City of Fairfield - Full Text — PDF pp. 1, 2",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-07/Resolution_City_of_Fairfield_Measure_P_Exhibit_A.pdf#page=1"
+          },
+          {
+            "name": "Measure P - City of Fairfield - Impartial Analysis — PDF pp. 1",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Fairfield_-_Final_Impartial_Analysis__Measure_P_-_Sales_Tax_Measure_.pdf#page=1"
+          },
+          {
+            "name": "CDTFA January 2027 change explanation checked December 2, 2026 — collection start not established",
+            "url": "https://cdtfa.ca.gov/taxes-and-fees/explanationoftaxratechanges.htm"
+          },
+          {
+            "name": "CDTFA L-1048 January 2027 notice checked December 2, 2026 — collection start not established",
+            "url": "https://cdtfa.ca.gov/formspubs/L1048.pdf"
+          },
+          {
+            "name": "CDTFA-823 revision 18, October 1, 2026, p. 13 — predates election",
+            "url": "https://cdtfa.ca.gov/formspubs/cdtfa823.pdf#page=13"
+          }
+        ]
+      },
+      "financial_followup": {
+        "collections": {
+          "status": "not_researched",
+          "amount": null,
+          "period": null,
+          "question": "What actual receipts are attributable to this measure, for which period and on what accounting basis?",
+          "next_document": "Official operative-date confirmation, then collector allocation statements and the receiving government’s actual revenue ledger",
+          "expected_date": null,
+          "sources": []
+        },
+        "administration_cost": {
+          "status": "not_researched",
+          "amount": null,
+          "period": null,
+          "question": "What actual collection and administration costs are attributable to this measure?",
+          "next_document": "Executed administration agreement, actual deductions and attributable expenditure/cost-allocation records",
+          "expected_date": null,
+          "sources": []
+        },
+        "expenditures": {
+          "status": "not_researched",
+          "amount": null,
+          "period": null,
+          "question": "Which receiving fund and actual expenditure records can be linked to these receipts without attributing pooled spending proportionally?",
+          "next_document": "Receiving fund ledger, transfer records, audited actual expenditure schedules and any measure-specific oversight report",
+          "expected_date": null,
+          "sources": []
+        }
+      },
+      "review_notes": [
+        "Calendar collection start not established in opened amendment.",
+        "Actual new receipts, administration deductions/costs and expenditures not sourced.",
+        "Do not use analysis proposed combined rate as a standalone levy rate or current operative combined rate.",
+        "Checked December 2, 2026: CDTFA’s January 1, 2027 change explanation and L-1048 did not establish this measure’s collection start. CDTFA-823 revision 18 (effective October 1, 2026), p. 13, predates the election. These negative searches do not establish nonoperation; city/CDTFA implementation confirmation remains necessary."
+      ]
+    },
+    {
+      "id": "solano-2026-11-03-measure-q",
+      "measure": "Q",
+      "jurisdiction": {
+        "name": "Fairfield",
+        "jurisdictional_id": 49599,
+        "ocd_id": "ocd-division/country:us/state:ca/place:fairfield"
+      },
+      "classification": "governance",
+      "change_types": [
+        "other"
+      ],
+      "summary": "Proposed change from an elected to an appointed City Clerk. This does not impose or amend a tax, fee, assessment or debt. Retained as an excluded governance item to reconcile the official measure list.",
+      "legal": {
+        "citation": "Proposed Fairfield Ordinance 2026-05, adding Municipal Code ch. 2 art. IX",
+        "completeness": "complete",
+        "sources": [
+          {
+            "name": "Measure Q - City of Fairfield - Full Text — PDF pp. 1, 2, 3",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-07/Resolution_City_of_Fairfield_Measure_Q_Exhibit_A.pdf#page=1"
+          },
+          {
+            "name": "Measure Q - City of Fairfield - Impartial Analysis — PDF pp. 1",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Fairfield_-_Final_Impartial_Analysis__Measure_Q_.pdf#page=1"
+          }
+        ],
+        "gap": null
+      },
+      "vote": {
+        "yes": 16826,
+        "no": 17340,
+        "scope": "whole_jurisdiction",
+        "certified": true,
+        "threshold": "majority",
+        "sources": [
+          {
+            "name": "Certified results — PDF pp. 22",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-12/Official_Election_Results_with_Certificate_of_Results.pdf#page=22"
+          }
+        ]
+      },
+      "ballot_outcome": "rejected",
+      "implementation": {
+        "status": "not_enacted",
+        "operative_date": null,
+        "sunset": null,
+        "depends_on": [],
+        "notes": "Rejected governance question; no separate charge or revenue stream.",
+        "sources": []
+      },
+      "financial_followup": {
+        "collections": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "administration_cost": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "expenditures": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        }
+      },
+      "review_notes": []
+    },
+    {
+      "id": "solano-2026-11-03-measure-u",
+      "measure": "U",
+      "jurisdiction": {
+        "name": "Dixon Unified School District",
+        "jurisdictional_id": 74683,
+        "ocd_id": "ocd-division/country:us/state:ca/county:solano/school_district:dixon_unified"
+      },
+      "classification": "bond",
+      "change_types": [
+        "debt_authorization"
+      ],
+      "summary": "Proposed $49,000,000 school-facilities general obligation bond authorization. Repayment would use ad valorem property tax if authorized and issued. The revised ballot and tax-rate statement estimate a highest annual rate of $30 per $100,000 assessed value, with an average $29; these are nonbinding estimates, not fixed levy rates. Proposed proceeds were restricted to facilities projects, with a building fund, oversight and audits.",
+      "legal": {
+        "citation": "Resolution 26-6782, Appendix A Full Text (Bond Authorization, Accountability Requirements, Information About Estimates and Projections, Bond Project List); revised Appendix B transmitted July28 2026; Appendix C Tax Rate Statement",
+        "completeness": "complete",
+        "sources": [
+          {
+            "name": "Resolution26-6782 and full text — PDF p.5 resolution number and election date; p.10 §18 effective on adoption; p.11 June18 adoption; p.12 Appendix A A-1 authorization and threshold; p.13 A-2 fund/reporting and estimates; pp.14–17 A-3–A-6 project list; p.18 original Appendix B",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-07/Resolution_Dixon_USD_Measure_U_REDACTED.pdf"
+          },
+          {
+            "name": "July28 2026 revised Appendix B — PDF p.1 transmittal and p.2 revised Appendix B",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Revised_75_Words_-_Transmittal_Letter_to_Registrar_-_Dixon_USD_Redacted.pdf"
+          },
+          {
+            "name": "Appendix C Tax Rate Statement — PDF p.1, numbered estimates1–3 and limitations",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/ixon_USD_Measure_U_Tax_Rate_Statement_Redacted.pdf"
+          },
+          {
+            "name": "County Counsel impartial analysis — PDF p.1, debt repayment, estimates, and 55% approval requirement",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Measure_U.Impartial_Analysis.Dixon_School_Bond.pdf"
+          }
+        ],
+        "gap": null
+      },
+      "vote": {
+        "yes": 4144,
+        "no": 4815,
+        "scope": "whole_jurisdiction",
+        "certified": true,
+        "threshold": "55_percent",
+        "sources": [
+          {
+            "name": "Solano certified November2026 results — Printed p.19/PDF p.20, Measure U",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-12/Official_Election_Results_with_Certificate_of_Results.pdf#page=20"
+          }
+        ]
+      },
+      "ballot_outcome": "rejected",
+      "implementation": {
+        "status": "not_enacted",
+        "operative_date": null,
+        "sunset": null,
+        "depends_on": [],
+        "notes": "Certified yes vote is below the 55% requirement. No operative tax or bond authorization arises from this measure. The election order’s adoption date is not a levy date.",
+        "sources": []
+      },
+      "financial_followup": {
+        "collections": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "administration_cost": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "expenditures": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        }
+      },
+      "review_notes": [
+        "The July 28, 2026 ballot-revision cover incorrectly references November 5, 2024. The adopted resolution and certified election record establish this as the November 3, 2026 measure; revised Appendix B does not itself state the election date. Retain the discrepancy rather than overwriting the original source.",
+        "The revision expresses an estimated three cents per $100 as $30 per $100,000. Neither expression is an actual collection total or a binding fixed annual tax rate.",
+        "Existing Dixon bond authorizations and their financial reports remain separate baseline candidates."
+      ]
+    },
+    {
+      "id": "solano-2026-11-03-measure-v",
+      "measure": "V",
+      "jurisdiction": {
+        "name": "Vacaville",
+        "jurisdictional_id": 70118,
+        "ocd_id": "ocd-division/country:us/state:ca/place:vacaville"
+      },
+      "classification": "tax",
+      "change_types": [
+        "new_charge"
+      ],
+      "summary": "Proposed new separate 1% Vacaville transactions and use tax for general city services, without changing the existing Measure M 0.75% levy. It was defeated. The ballot’s projected $28 million annual revenue is not an actual collection amount.",
+      "legal": {
+        "citation": "Vacaville Resolution No.2026-106; proposed Ordinance No.2023 adding Municipal Code chapter3.15",
+        "completeness": "partial",
+        "sources": [
+          {
+            "name": "Calling resolution — PDF pp. 1, 2, 3, 4, 5, 6",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-07/Resolution_City_of_Vacaville_Measure_V_REDACTED.pdf#page=1"
+          },
+          {
+            "name": "Official impartial analysis — PDF pp. 1, 2",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Impartial_Analysis.FINAL_Measure_V.pdf#page=1"
+          }
+        ],
+        "gap": "The county’s file labeled Resolution & Full Text contains the six-page calling resolution but omits referenced Exhibit A, the proposed tax ordinance. The complete levy instrument has not been opened."
+      },
+      "vote": {
+        "yes": 17040,
+        "no": 18633,
+        "scope": "whole_jurisdiction",
+        "certified": true,
+        "threshold": "majority",
+        "sources": [
+          {
+            "name": "Certified result — PDF pp. 22",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-12/Official_Election_Results_with_Certificate_of_Results.pdf#page=22"
+          }
+        ]
+      },
+      "ballot_outcome": "rejected",
+      "implementation": {
+        "status": "not_enacted",
+        "operative_date": null,
+        "sunset": null,
+        "depends_on": [],
+        "notes": "Rejected proposal. The official analysis anticipated April 1, 2027, but that is not an operative date. Keep Measure M separate. The calling resolution refers to Exhibit A proposed Ordinance 2023, which is absent from the opened county PDF.",
+        "sources": []
+      },
+      "financial_followup": {
+        "collections": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "administration_cost": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "expenditures": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        }
+      },
+      "review_notes": [
+        "County PDF labeled Resolution & Full Text contains only six-page calling resolution; ExhibitA proposed ordinance referenced but omitted.",
+        "Actual levy definition not fully opened; source completeness must remain partial.",
+        "No collected revenue, actual administration cost, or expenditure attribution exists in opened election documents."
+      ]
+    },
+    {
+      "id": "solano-2026-11-03-measure-x",
+      "measure": "X",
+      "jurisdiction": {
+        "name": "Benicia",
+        "jurisdictional_id": 42480,
+        "ocd_id": "ocd-division/country:us/state:ca/place:benicia"
+      },
+      "classification": "tax",
+      "change_types": [
+        "rate_change",
+        "base_change"
+      ],
+      "summary": "Approved modernization of Benicia’s business-license tax. Gross-receipts rates per $1,000 are $0.25 general/retail, $0.75 contractors and services, $1 industrial/professional/property rental, and $1.25 petroleum; marine terminals separately pay $3 per $100, without the ordinary cap. Established businesses with receipts not exceeding $100,000 are exempt. The ordinary cap starts at $1,500 and increases 10% annually beginning 2028 toward $25,000. General Fund use does not establish tax-specific spending.",
+      "legal": {
+        "citation": "Benicia Resolution26-77; voter ordinance amending BMC chapters5.04 and5.06",
+        "completeness": "complete",
+        "sources": [
+          {
+            "name": "Defining instrument — PDF pp. 1, 2, 3, 7, 8, 17, 18, 28, 29, 30",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Resolution_City_of_Benicia_Measure_X_REDACTED.pdf#page=1"
+          },
+          {
+            "name": "Official impartial analysis — PDF pp. 1, 2",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Measure_X_City_Attorney_Impartial_Analysis_of_Business_License_Tax_Measure.pdf#page=1"
+          },
+          {
+            "name": "Corrected ballot notice — PDF pp. 1, 2",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Corrected_Notice_of_Measures_Benicia_XYZ.pdf#page=1"
+          }
+        ],
+        "gap": null
+      },
+      "vote": {
+        "yes": 8275,
+        "no": 4936,
+        "scope": "whole_jurisdiction",
+        "certified": true,
+        "threshold": "majority",
+        "sources": [
+          {
+            "name": "Certified result — PDF pp. 23",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-12/Official_Election_Results_with_Certificate_of_Results.pdf#page=23"
+          }
+        ]
+      },
+      "ballot_outcome": "approved",
+      "implementation": {
+        "status": "awaiting_operation",
+        "operative_date": null,
+        "sunset": "Until majority of qualified electors terminate taxing authority (ordinance section8).",
+        "depends_on": [],
+        "notes": "The ordinance becomes legally effective 10 days after Council declaration of the result; that declaration was not opened. The analysis anticipates January 1, 2027 for new rates, but actual implementation and first billing must be confirmed. No operative date has been filled from the anticipated date.",
+        "sources": [
+          {
+            "name": "Defining instrument — PDF pp. 1, 2, 3, 7, 8, 17, 18, 28, 29, 30",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Resolution_City_of_Benicia_Measure_X_REDACTED.pdf#page=1"
+          },
+          {
+            "name": "Official impartial analysis — PDF pp. 1, 2",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Measure_X_City_Attorney_Impartial_Analysis_of_Business_License_Tax_Measure.pdf#page=1"
+          },
+          {
+            "name": "Corrected ballot notice — PDF pp. 1, 2",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Corrected_Notice_of_Measures_Benicia_XYZ.pdf#page=1"
+          }
+        ]
+      },
+      "financial_followup": {
+        "collections": {
+          "status": "not_researched",
+          "amount": null,
+          "period": null,
+          "question": "What actual receipts are attributable to this measure, for which period and on what accounting basis?",
+          "next_document": "Official operative-date confirmation, then collector allocation statements and the receiving government’s actual revenue ledger",
+          "expected_date": null,
+          "sources": []
+        },
+        "administration_cost": {
+          "status": "not_researched",
+          "amount": null,
+          "period": null,
+          "question": "What actual collection and administration costs are attributable to this measure?",
+          "next_document": "Executed administration agreement, actual deductions and attributable expenditure/cost-allocation records",
+          "expected_date": null,
+          "sources": []
+        },
+        "expenditures": {
+          "status": "not_researched",
+          "amount": null,
+          "period": null,
+          "question": "Which receiving fund and actual expenditure records can be linked to these receipts without attributing pooled spending proportionally?",
+          "next_document": "Receiving fund ledger, transfer records, audited actual expenditure schedules and any measure-specific oversight report",
+          "expected_date": null,
+          "sources": []
+        }
+      },
+      "review_notes": [
+        "Need City Council result-declaration record and enacted ordinance number to determine actual legal effective date.",
+        "Need official implementation notice to confirm transition into2027 and first billing treatment; tax normally dueFebruary1 following taxable calendar year (BMC5.04.030(B)(1)).",
+        "Election revenue estimate is not collections; actual receipts, administration costs, and spending remain unknown.",
+        "The original county notice mislabels the X/Y/Z headings. Use the corrected Benicia notice and actual legal texts: X business license, Y limited charter, Z real-property transfer tax.",
+        "The full ordinance exempts receipts not exceeding $100,000; the analysis says less than $100,000. Preserve the inclusive legal boundary from the ordinance."
+      ]
+    },
+    {
+      "id": "solano-2026-11-03-measure-y",
+      "measure": "Y",
+      "jurisdiction": {
+        "name": "Benicia",
+        "jurisdictional_id": 42480,
+        "ocd_id": "ocd-division/country:us/state:ca/place:benicia"
+      },
+      "classification": "governance",
+      "change_types": [
+        "enabling_governance"
+      ],
+      "summary": "Proposed limited charter enabling Benicia to impose the real-property transfer tax in Measure Z if both measures passed. This is enabling governance, not a separate tax or charge. The electorate rejected it.",
+      "legal": {
+        "citation": "Benicia Resolution26-81 (rescinds26-75); proposed limited charter/title1A",
+        "completeness": "complete",
+        "sources": [
+          {
+            "name": "Defining instrument — PDF pp. 1, 2, 3, 4, 8, 9, 10",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Resolution_City_of_Benicia_Measure_Y_FINAL_REDACTED.pdf#page=1"
+          },
+          {
+            "name": "Official impartial analysis — PDF pp. 1",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/City_Attorney_s_Impartial_Analysis_-_Measure_Y__Limited_Charter_.pdf#page=1"
+          },
+          {
+            "name": "Corrected ballot notice — PDF pp. 1, 2",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Corrected_Notice_of_Measures_Benicia_XYZ.pdf#page=1"
+          }
+        ],
+        "gap": null
+      },
+      "vote": {
+        "yes": 5824,
+        "no": 7087,
+        "scope": "whole_jurisdiction",
+        "certified": true,
+        "threshold": "majority",
+        "sources": [
+          {
+            "name": "Certified result — PDF pp. 23",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-12/Official_Election_Results_with_Certificate_of_Results.pdf#page=23"
+          }
+        ]
+      },
+      "ballot_outcome": "rejected",
+      "implementation": {
+        "status": "not_enacted",
+        "operative_date": null,
+        "sunset": null,
+        "depends_on": [],
+        "notes": "Rejected limited charter. It creates no separate revenue stream and does not satisfy the legal prerequisite for Measure Z.",
+        "sources": []
+      },
+      "financial_followup": {
+        "collections": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "administration_cost": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "expenditures": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        }
+      },
+      "review_notes": [
+        "No charge, rate, collections, administration, or spending metrics should be populated forY.",
+        "The original county notice mislabels the X/Y/Z headings. Use the corrected Benicia notice and actual legal texts: X business license, Y limited charter, Z real-property transfer tax."
+      ]
+    },
+    {
+      "id": "solano-2026-11-03-measure-z",
+      "measure": "Z",
+      "jurisdiction": {
+        "name": "Benicia",
+        "jurisdictional_id": 42480,
+        "ocd_id": "ocd-division/country:us/state:ca/place:benicia"
+      },
+      "classification": "tax",
+      "change_types": [
+        "new_charge"
+      ],
+      "summary": "Proposed additional Benicia real-property transfer tax at $4, $6 or $8 per $1,000 or fractional part, based on the whole sale-value tier: up to $2 million, over $2 million through $10 million, and over $10 million. The ordinance includes an exemption for specified previously completed residential property sold for no more than $2 million. The measure won a majority but cannot take effect because companion charter Measure Y failed.",
+      "legal": {
+        "citation": "Benicia Resolution26-82 (rescinds26-76); proposed voter ordinance adding BMCchapter3.17",
+        "completeness": "complete",
+        "sources": [
+          {
+            "name": "Defining instrument — PDF pp. 1, 2, 3, 4, 8, 9, 11, 12",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Resolution_City_of_Benicia_Measure_Z_FINAL_REDACTED.pdf#page=1"
+          },
+          {
+            "name": "Official impartial analysis — PDF pp. 1",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/City_Attorney_s_Impartial_Analysis_-_Measure_Z__RPTT_.pdf#page=1"
+          },
+          {
+            "name": "Corrected ballot notice — PDF pp. 1, 2",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Corrected_Notice_of_Measures_Benicia_XYZ.pdf#page=1"
+          }
+        ],
+        "gap": null
+      },
+      "vote": {
+        "yes": 6778,
+        "no": 6435,
+        "scope": "whole_jurisdiction",
+        "certified": true,
+        "threshold": "majority",
+        "sources": [
+          {
+            "name": "Certified result — PDF pp. 23",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-12/Official_Election_Results_with_Certificate_of_Results.pdf#page=23"
+          }
+        ]
+      },
+      "ballot_outcome": "approved",
+      "implementation": {
+        "status": "condition_not_met",
+        "operative_date": null,
+        "sunset": null,
+        "depends_on": [
+          "solano-2026-11-03-measure-y"
+        ],
+        "notes": "The official impartial analysis requires both Y and Z to be approved. Y was rejected. Z’s majority approval therefore does not establish an operative tax; preserve the approved ballot outcome and the unmet dependency separately. Obtain the Council disposition for administrative follow-through.",
+        "sources": [
+          {
+            "name": "Defining instrument — PDF pp. 1, 2, 3, 4, 8, 9, 11, 12",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Resolution_City_of_Benicia_Measure_Z_FINAL_REDACTED.pdf#page=1"
+          },
+          {
+            "name": "Official impartial analysis — PDF pp. 1",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/City_Attorney_s_Impartial_Analysis_-_Measure_Z__RPTT_.pdf#page=1"
+          },
+          {
+            "name": "Corrected ballot notice — PDF pp. 1, 2",
+            "url": "https://content.solanocounty.gov/sites/default/files/2026-08/Corrected_Notice_of_Measures_Benicia_XYZ.pdf#page=1"
+          }
+        ]
+      },
+      "financial_followup": {
+        "collections": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "administration_cost": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        },
+        "expenditures": {
+          "status": "not_applicable",
+          "amount": null,
+          "period": null,
+          "question": "This measure supplies no operative revenue stream. Do not record zero or copy financial amounts from the continuing underlying tax. Election/proposal costs, if investigated, are a separate question.",
+          "next_document": null,
+          "expected_date": null,
+          "sources": []
+        }
+      },
+      "review_notes": [
+        "Do not markZ simply failed, and do not promote to active charge: ballot outcome approved, legal implementation blocked byY rejection.",
+        "Need City Council official declaration/implementation disposition to close administrative follow-up, without treating majority yes as sufficient.",
+        "Existing documentary transfer tax remains separate; proposedZ rates are additional to amount authorized under RTC11911.",
+        "The original county notice mislabels the X/Y/Z headings. Use the corrected Benicia notice and actual legal texts: X business license, Y limited charter, Z real-property transfer tax.",
+        "Use the operative ordinance’s tier boundaries; recitals use conflicting endpoints. Existing documentary transfer tax remains a separate charge."
+      ]
+    }
+  ]
+}
