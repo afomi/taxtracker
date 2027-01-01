@@ -6,7 +6,7 @@ The executable working definition is [COVERAGE_DEFINITION.md](COVERAGE_DEFINITIO
 
 TaxTracker should become a dependable, reusable index of government charges, their legal history, collections, administration costs, and documented use. Official instruments remain the legal authority. Jurisdictional identifies the government; TaxTracker identifies the charge. Unknown stays unknown.
 
-This extends [PLAN.md](../PLAN.md), [the document-finding method](../SOURCE_DOCUMENTS.md), and [the data model](DATA_MODEL.md). The near-term work is evidence collection and reconciliation. New diagrams, receipts, and national comparison interfaces follow that evidence.
+This extends [PLAN.md](../PLAN.md), [the document-finding method](../SOURCE_DOCUMENTS.md), and [the data model](DATA_MODEL.md). The plain-language path from the idea of a tax, through the statute and the offices, to the budget is [THE_PATH.md](THE_PATH.md). The near-term work is evidence collection and reconciliation. New diagrams, receipts, and national comparison interfaces follow that evidence.
 
 ## Work at two scales
 
