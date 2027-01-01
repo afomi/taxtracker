@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "reviewed_at", "roster", "county", "limits", "governments"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "reviewed_at": { "type": "string", "format": "date" },
+    "roster": { "$ref": "#/$defs/source" },
+    "county": { "$ref": "#/$defs/identity" },
+    "limits": { "type": "string", "minLength": 1 },
+    "governments": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/government" }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "url", "review_scope"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri" },
+        "review_scope": { "type": "string", "minLength": 1 }
+      }
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "jurisdictional_id", "ocd_id"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "jurisdictional_id": { "type": "integer", "minimum": 1 },
+        "ocd_id": { "type": "string", "pattern": "^ocd-division/" }
+      }
+    },
+    "government": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "level", "roster_kind", "jurisdictional_id", "ocd_id", "website", "documents", "gaps"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "level": { "enum": ["county", "city"] },
+        "roster_kind": { "enum": ["county", "city", "town"] },
+        "jurisdictional_id": { "type": "integer", "minimum": 1 },
+        "ocd_id": { "type": "string", "pattern": "^ocd-division/" },
+        "website": { "type": ["string", "null"], "format": "uri" },
+        "documents": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/document" }
+        },
+        "gaps": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+      }
+    },
+    "document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["role", "title", "fiscal_period", "url", "index_url", "opened", "latest", "review_scope"],
+      "properties": {
+        "role": { "enum": ["acfr", "adopted_budget"] },
+        "title": { "type": "string", "minLength": 1 },
+        "fiscal_period": { "type": ["string", "null"], "minLength": 1 },
+        "url": { "type": "string", "format": "uri" },
+        "index_url": { "type": ["string", "null"], "format": "uri" },
+        "opened": { "enum": ["index", "pdf"] },
+        "latest": { "type": "boolean" },
+        "review_scope": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

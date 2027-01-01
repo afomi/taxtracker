@@ -1,0 +1,440 @@
+{
+  "id": "contra-costa-ca-financial-publications",
+  "reviewed_at": "2026-12-30",
+  "roster": {
+    "name": "California Roster 2025, Incorporated Cities and Town Officials",
+    "url": "https://admin.cdn.sos.ca.gov/ca-roster/2025/cities-towns.pdf",
+    "review_scope": "Word positions were read from the roster PDF and split into the two columns. Every entry whose county line is this county is included. Bare hosts were given an https scheme. The roster is the city list, not a financial report."
+  },
+  "county": {
+    "name": "Contra Costa",
+    "jurisdictional_id": 2040,
+    "ocd_id": "ocd-division/country:us/state:ca/county:contra_costa"
+  },
+  "limits": "This register lists the incorporated cities and the county from the California Roster 2025, plus the county government. A row records an ACFR or adopted budget only when that page or file was opened on 2026-12-30. An index link is not a reading of the revenue schedules. A budget line is not a tax. Special districts are outside this pass.",
+  "governments": [
+    {
+      "id": "contra-costa-county",
+      "name": "Contra Costa County",
+      "level": "county",
+      "roster_kind": "county",
+      "jurisdictional_id": 2040,
+      "ocd_id": "ocd-division/country:us/state:ca/county:contra_costa",
+      "website": "https://www.contracosta.ca.gov/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "2025 ACFR (PDF)",
+          "fiscal_period": null,
+          "url": "https://www.contracosta.ca.gov/DocumentCenter/View/89606",
+          "index_url": "https://www.contracosta.ca.gov/10627/Archived-Publications",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The Auditor-Controller archived-publications page was opened. Under Annual Comprehensive Financial Reports (ACFR), the first link text is 2025 ACFR (PDF). A direct request for the DocumentCenter URL returned HTTP 403, so the PDF was not read."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "FY26-27 Adopted Budget",
+          "fiscal_period": "FY26-27",
+          "url": "https://www.contracosta.ca.gov/DocumentCenter/View/91798/FY26-27-Adopted-Budget-Book-Final",
+          "index_url": "https://www.contracosta.ca.gov/770/Budget-Documents",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The budget-documents page was opened. Under Fiscal Year 2026-2027, the adopted-budget PDF link uses this title. A direct request for the DocumentCenter URL returned HTTP 403, so the book was not read."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "antioch",
+      "name": "Antioch",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 41041,
+      "ocd_id": "ocd-division/country:us/state:ca/place:antioch",
+      "website": "https://www.antiochca.gov/",
+      "documents": [],
+      "gaps": [
+        "The reports page returned a Cloudflare block. The budget page returned a challenge. No document was opened."
+      ]
+    },
+    {
+      "id": "brentwood",
+      "name": "Brentwood",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 43549,
+      "ocd_id": "ocd-division/country:us/state:ca/place:brentwood",
+      "website": "https://www.brentwoodca.gov",
+      "documents": [],
+      "gaps": [
+        "No finance page was opened on 2026-12-30. This government is listed because the California Roster 2025 places it in this county."
+      ]
+    },
+    {
+      "id": "clayton",
+      "name": "Clayton",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 45867,
+      "ocd_id": "ocd-division/country:us/state:ca/place:clayton",
+      "website": "https://claytonca.gov/",
+      "documents": [],
+      "gaps": [
+        "No finance page was opened on 2026-12-30. This government is listed because the California Roster 2025 places it in this county."
+      ]
+    },
+    {
+      "id": "concord",
+      "name": "Concord",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 46409,
+      "ocd_id": "ocd-division/country:us/state:ca/place:concord",
+      "website": "https://cityofconcord.org/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "2025 Annual Comprehensive Financial Report",
+          "fiscal_period": "2025",
+          "url": "https://cityofconcord.org/DocumentCenter/View/14446/2025-Annual-Comprehensive-Financial-Report",
+          "index_url": "https://cityofconcord.org/268/Financial-Reports",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Annual Financial Reports page and the Finance page were opened. The first ACFR link uses this title. The file returned HTTP 200, content-type application/pdf, 11450437 bytes, and begins with %PDF-1.7. The download name is 1. Annual Comprehensive Financial Report FY2025_clickable.pdf. The interior was not read."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "Adopted 2025-27 Operating Budget",
+          "fiscal_period": "2025-27",
+          "url": "https://cityofconcord.org/DocumentCenter/View/13429/Adopted-Biennial-Operating-Budget-for-FYs-2025-26--2026-27",
+          "index_url": "https://cityofconcord.org/231/Finance",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Finance page was opened. The link text is Adopted 2025-27 Operating Budget. The file returned HTTP 200, content-type application/pdf, 49054930 bytes, and begins with %PDF-1.7. The download name is Adopted Budget Document FYs 2025-26 and 2026-27. An image alt on the same link says cover of budget report for fiscal years 2023-25. The interior was not read."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "danville",
+      "name": "Danville",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 47297,
+      "ocd_id": "ocd-division/country:us/state:ca/place:danville",
+      "website": "https://www.danville.ca.gov",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "2026 Annual Comprehensive Financial Report (PDF)",
+          "fiscal_period": "2026",
+          "url": "https://www.danville.ca.gov/DocumentCenter/View/13665/2026-Annual-Comprehensive-Financial-Report-PDF",
+          "index_url": "https://www.danville.ca.gov/635/ACFR",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Annual Comprehensive Financial Reports page was opened. Its first link uses this title. The file returned HTTP 200, content-type application/pdf, 4070925 bytes, and begins with %PDF-1.6. The download name is 2026_Danville, Town of_ACFR_FINAL Report 12.07.2026. The interior was not read. The roster lists Danville as a city. The site calls itself the Town of Danville."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "2026-27 Annual Operating Budget and CIP (PDF)",
+          "fiscal_period": "2026-27",
+          "url": "https://www.danville.ca.gov/DocumentCenter/View/13234/2026-27-Annual-Operating-Budget-and-CIP",
+          "index_url": "https://www.danville.ca.gov/634/Budget",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Budget page was opened. It says the Budget and CIP was adopted by the Town Council at its June 3 meeting. The first budget link uses this title and does not itself say adopted. The file returned HTTP 200, content-type application/pdf, 51491709 bytes, and begins with %PDF-1.7. The download name is FULL BUDGET BINDER 2026-2027. The interior was not read."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "el-cerrito",
+      "name": "El Cerrito",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 48837,
+      "ocd_id": "ocd-division/country:us/state:ca/place:el_cerrito",
+      "website": "https://www.elcerrito.gov/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "2025-26 City of El Cerrito ACFR_Final.pdf",
+          "fiscal_period": "2025-26",
+          "url": "https://www.elcerrito.gov/ArchiveCenter/ViewFile/Item/8337",
+          "index_url": "https://www.elcerrito.gov/232/Budget-Financial-Information",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Budget / Financial Information page was opened. Its link text is View Most Recent ACFR. That link returned HTTP 200, content-type application/pdf, 10900239 bytes, and begins with %PDF-1.7. The download name is 2025-26 City of El Cerrito ACFR_Final.pdf. The page link does not print a year. The interior was not read."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "View the full Adopted FY 2026-27 and FY 2027-28 Biennial Budget",
+          "fiscal_period": "FY 2026-27 and FY 2027-28",
+          "url": "https://elcerrito.gov/BiennialBudgetFY27FY28",
+          "index_url": "https://www.elcerrito.gov/232/Budget-Financial-Information",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The same page was opened. The link text uses this title. The destination page was not opened. A separate Biennial Budget In Brief was not used."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "hercules",
+      "name": "Hercules",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 53077,
+      "ocd_id": "ocd-division/country:us/state:ca/place:hercules",
+      "website": "https://www.herculesca.gov",
+      "documents": [],
+      "gaps": [
+        "No finance page was opened on 2026-12-30. This government is listed because the California Roster 2025 places it in this county."
+      ]
+    },
+    {
+      "id": "lafayette",
+      "name": "Lafayette",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 55638,
+      "ocd_id": "ocd-division/country:us/state:ca/place:lafayette",
+      "website": "https://www.lovelafayette.org",
+      "documents": [],
+      "gaps": [
+        "No finance page was opened on 2026-12-30. This government is listed because the California Roster 2025 places it in this county."
+      ]
+    },
+    {
+      "id": "martinez",
+      "name": "Martinez",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 58203,
+      "ocd_id": "ocd-division/country:us/state:ca/place:martinez",
+      "website": "https://www.cityofmartinez.org",
+      "documents": [],
+      "gaps": [
+        "No finance page was opened on 2026-12-30. This government is listed because the California Roster 2025 places it in this county."
+      ]
+    },
+    {
+      "id": "moraga",
+      "name": "Moraga",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 59714,
+      "ocd_id": "ocd-division/country:us/state:ca/place:moraga",
+      "website": "https://www.moraga.ca.us/",
+      "documents": [],
+      "gaps": [
+        "No finance page was opened on 2026-12-30. This government is listed because the California Roster 2025 places it in this county."
+      ]
+    },
+    {
+      "id": "oakley",
+      "name": "Oakley",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 61606,
+      "ocd_id": "ocd-division/country:us/state:ca/place:oakley",
+      "website": "https://www.oakleyca.gov/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "ACFR FY 2025 to 2026 (PDF)",
+          "fiscal_period": "FY 2025 to 2026",
+          "url": "https://www.oakleyca.gov/Archive.aspx?ADID=467",
+          "index_url": "https://www.oakleyca.gov/Archive.aspx?AMID=36",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The Financial Documents page links an ACFR archive. That archive was opened. Its first link uses this title. The file itself was not opened."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "FY 2026 to 2027 Adopted Budget (PDF)",
+          "fiscal_period": "FY 2026 to 2027",
+          "url": "https://www.oakleyca.gov/Archive.aspx?ADID=430",
+          "index_url": "https://www.oakleyca.gov/Archive.aspx?AMID=37",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The City Budget archive was opened. Its first link uses this title. The file itself was not opened."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "orinda",
+      "name": "Orinda",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 62073,
+      "ocd_id": "ocd-division/country:us/state:ca/place:orinda",
+      "website": "https://cityoforinda.gov/",
+      "documents": [],
+      "gaps": [
+        "No finance page was opened on 2026-12-30. This government is listed because the California Roster 2025 places it in this county."
+      ]
+    },
+    {
+      "id": "pinole",
+      "name": "Pinole",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 63321,
+      "ocd_id": "ocd-division/country:us/state:ca/place:pinole",
+      "website": "https://www.pinole.gov/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "ACFR 6-30-25",
+          "fiscal_period": "6-30-25",
+          "url": "https://www.pinole.gov/wp-content/uploads/2026/01/2025_Pinole-City-of_ACFR_FINAL.pdf",
+          "index_url": "https://www.pinole.gov/financial-reports/",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Financial Reports page was opened under Annual Comprehensive Financial Reports. The first ACFR link uses this title. A range request returned HTTP 206, content-type application/pdf, and the bytes begin with %PDF-1.6. The interior was not read."
+        }
+      ],
+      "gaps": [
+        "The same page's newest budget link is Budget for FY2026-2027. The link text does not say adopted. The prior-year file name includes Final-Proposed. The budget file was not opened."
+      ]
+    },
+    {
+      "id": "pittsburg",
+      "name": "Pittsburg",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 63364,
+      "ocd_id": "ocd-division/country:us/state:ca/place:pittsburg",
+      "website": "https://www.pittsburgca.gov/home",
+      "documents": [],
+      "gaps": [
+        "No finance page was opened on 2026-12-30. This government is listed because the California Roster 2025 places it in this county."
+      ]
+    },
+    {
+      "id": "pleasant-hill",
+      "name": "Pleasant Hill",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 63484,
+      "ocd_id": "ocd-division/country:us/state:ca/place:pleasant_hill",
+      "website": "https://www.phillca.gov/",
+      "documents": [],
+      "gaps": [
+        "No finance page was opened on 2026-12-30. This government is listed because the California Roster 2025 places it in this county."
+      ]
+    },
+    {
+      "id": "richmond",
+      "name": "Richmond",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 64845,
+      "ocd_id": "ocd-division/country:us/state:ca/place:richmond",
+      "website": "https://www.ci.richmond.ca.us/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "2024-2025",
+          "fiscal_period": "2024-2025",
+          "url": "https://www.ci.richmond.ca.us/DocumentCenter/View/78557",
+          "index_url": "https://www.ci.richmond.ca.us/2969/Annual-Comprehensive-Financial-Report-AC",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The page title is Annual Comprehensive Financial Report (ACFR). The first link text is 2024-2025. The file was not opened."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "Adopted FY2026-27 Operating Budget",
+          "fiscal_period": "FY2026-27",
+          "url": "https://www.ci.richmond.ca.us/DocumentCenter/View/82000/Adopted-FY2026-27-Operating-Budget-PDF",
+          "index_url": "https://www.ci.richmond.ca.us/183/Budget-Documents",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Budget Documents page was opened under Adopted Budgets. The link text is Adopted FY2026-27 Operating Budget. The file returned HTTP 200, content-type application/pdf, 68099826 bytes, and begins with %PDF-1.7. The download name is Adopted FY2026-27 Operating Budget.pdf. The interior was not read. A separate CIP budget was not used."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "san-pablo",
+      "name": "San Pablo",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 66026,
+      "ocd_id": "ocd-division/country:us/state:ca/place:san_pablo",
+      "website": "https://www.sanpabloca.gov/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "CURRENT",
+          "fiscal_period": null,
+          "url": "https://www.sanpabloca.gov/DocumentCenter/View/18583/San-Pablo-ACFR-FY2025",
+          "index_url": "https://www.sanpabloca.gov/407/City-Financial-Reports",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The City Financial Reports page was opened. Under Annual Comprehensive Financial Report (ACFR), the link text is CURRENT. The file returned HTTP 200, content-type application/pdf, 6734045 bytes, and begins with %PDF-1.7. The download name is San Pablo ACFR FY2025.pdf. The link text does not print a year. The interior was not read."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "FY 2026-27 & FY2027-28 Adopted Biennial Budget",
+          "fiscal_period": "FY 2026-27 and FY 2027-28",
+          "url": "https://city-san-pablo-ca-cleardoc.cleargov.com/24360",
+          "index_url": "https://www.sanpabloca.gov/407/City-Financial-Reports",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The same page was opened. The link text uses this title. The ClearGov book was not opened."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "san-ramon",
+      "name": "San Ramon",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 66036,
+      "ocd_id": "ocd-division/country:us/state:ca/place:san_ramon",
+      "website": "https://www.sanramon.ca.gov",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "2024/2025",
+          "fiscal_period": "2024/2025",
+          "url": "https://www.sanramon.ca.gov/UserFiles/Servers/Server_10826046/File/Finance/San%20Ramon%20ACFR%20FY2025%20012726%20web%20with%20RC%20Final%20and%20MOIC.pdf",
+          "index_url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/finance/budget_docs_financial_statements",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The Budget Docs and Financial Statements page was opened. Under the heading ANNUAL COMPREHENSIVE FINANCIAL REPORT, the first year row is 2024/2025 and the link text is View. The file was not opened."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "2026/2027",
+          "fiscal_period": "2026/2027",
+          "url": "https://www.sanramon.ca.gov/UserFiles/Servers/Server_10826046/File/Finance/FY%202026-27%20Budget%20FINAL%20-%20Web.pdf",
+          "index_url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/finance/budget_docs_financial_statements",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The same page has a column headed ADOPTED BUDGET. The first row is 2026/2027 and the link text is View. The link title is FY27 Adopted Budget. The file was not opened. The Budget at a Glance link in that row was not used."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "walnut-creek",
+      "name": "Walnut Creek",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 70776,
+      "ocd_id": "ocd-division/country:us/state:ca/place:walnut_creek",
+      "website": "https://www.walnutcreekca.gov/",
+      "documents": [],
+      "gaps": [
+        "No finance page was opened on 2026-12-30. This government is listed because the California Roster 2025 places it in this county."
+      ]
+    }
+  ]
+}

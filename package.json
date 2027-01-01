@@ -20,6 +20,7 @@
     "validate:coverage": "node lib/build-election-coverage.cjs --check",
     "assess:coverage": "node lib/assess-coverage.cjs",
     "validate:baselines": "node lib/assess-coverage.cjs --check",
+    "validate:publications": "node scripts/check-financial-publications.cjs",
     "new:tax": "node lib/new-tax.cjs",
     "build:css": "npx @tailwindcss/cli -i ./assets/css/main.css -o ./assets/css/styles.css --minify",
     "watch:css": "npx @tailwindcss/cli -i ./assets/css/main.css -o ./assets/css/styles.css --watch",

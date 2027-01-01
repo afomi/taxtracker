@@ -1,0 +1,166 @@
+{
+  "id": "yolo-ca-financial-publications",
+  "reviewed_at": "2026-12-30",
+  "roster": {
+    "name": "California Roster 2025, Incorporated Cities and Town Officials",
+    "url": "https://admin.cdn.sos.ca.gov/ca-roster/2025/cities-towns.pdf",
+    "review_scope": "Word positions were read from the roster PDF and split into the two columns. Every entry whose county line is this county is included. Bare hosts were given an https scheme. The roster is the city list, not a financial report."
+  },
+  "county": {
+    "name": "Yolo",
+    "jurisdictional_id": 1118,
+    "ocd_id": "ocd-division/country:us/state:ca/county:yolo"
+  },
+  "limits": "This register lists the incorporated cities and the county from the California Roster 2025, plus the county government. A row records an ACFR or adopted budget only when that page or file was opened on 2026-12-30. An index link is not a reading of the revenue schedules. A budget line is not a tax. Special districts are outside this pass.",
+  "governments": [
+    {
+      "id": "yolo-county",
+      "name": "Yolo County",
+      "level": "county",
+      "roster_kind": "county",
+      "jurisdictional_id": 1118,
+      "ocd_id": "ocd-division/country:us/state:ca/county:yolo",
+      "website": "https://www.yolocounty.gov/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "Annual Comprehensive Financial Report",
+          "fiscal_period": "fiscal year ended June 30, 2025",
+          "url": "https://www.yolocounty.gov/home/showpublisheddocument/89342/639239632504400000",
+          "index_url": null,
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "Cover text was read from this file: Annual Comprehensive Financial Report for the fiscal year ended June 30, 2025, prepared by the Department of Financial Services. Revenue schedules were not extracted. A Wayback capture of the publications page from 2026-09-13 lists Financial Statements, Fiscal Year Ended June 30, 2025, at a different document id, 87095. That file was not opened."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "2025-2026",
+          "fiscal_period": "2025-2026",
+          "url": "https://www.yolocounty.gov/home/showpublisheddocument/86464/639005696002770000",
+          "index_url": "https://web.archive.org/web/20260913090508/https://www.yolocounty.gov/government/general-government-departments/financial-services/publications",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The live publications page was not opened. This index is a Wayback capture from 2026-09-13. The heading is Adopted Budget (by Accounts). The first link text is 2025-2026. The PDF was not opened. A document posted after that capture is not in this row."
+        }
+      ],
+      "gaps": [
+        "The adopted-budget row comes from a 2026-09-13 capture, and the file itself was not opened. The heading says Adopted Budget (by Accounts), so this row does not claim the full budget book was read."
+      ]
+    },
+    {
+      "id": "davis",
+      "name": "Davis",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 47368,
+      "ocd_id": "ocd-division/country:us/state:ca/place:davis",
+      "website": "https://www.cityofdavis.org/home",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "Davis 2023 Annual Comprehensive Financial Report",
+          "fiscal_period": "2023",
+          "url": "https://www.cityofdavis.org/home/showpublisheddocument/21377/639074455127530000",
+          "index_url": "https://web.archive.org/web/20260908082227/https://www.cityofdavis.org/city-hall/finance/comprehensive-annual-financial-reports-cafr",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The live finance page was not opened. This index is a Wayback capture from 2026-09-08. It says the most recent report is Davis 2023 Annual Comprehensive Financial Report, and that staff will post the FY 2024 ACFR when it is finished. The PDF was not opened."
+        }
+      ],
+      "gaps": [
+        "The capture says the FY 2024 ACFR was not posted yet. The live site was not opened, so a later report would not appear here.",
+        "No adopted-budget page was opened."
+      ]
+    },
+    {
+      "id": "west-sacramento",
+      "name": "West Sacramento",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 71530,
+      "ocd_id": "ocd-division/country:us/state:ca/place:west_sacramento",
+      "website": "https://www.cityofwestsacramento.org/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "Annual Comprehensive Financial Report for the Fiscal Year Ended June 30, 2025",
+          "fiscal_period": "Fiscal Year Ended June 30, 2025",
+          "url": "https://www.cityofwestsacramento.org/home/showpublisheddocument/21232/639064778834200000",
+          "index_url": "https://web.archive.org/web/20261118195349/https://www.cityofwestsacramento.org/government/departments/finance-department/financial-documents",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The live finance page was not opened. This index is a Wayback capture from 2026-11-18, under the heading Annual Comprehensive Financial Reports (ACFR). The first city link uses this title. A separate West Sacramento Area Flood Control Agency report is also listed and is not this document. The city PDF was not opened."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "2026-2027 Adopted Budget",
+          "fiscal_period": "2026-2027",
+          "url": "https://westsacramento.openbook.questica.com/#/budget-book/FY2026-27Adopted",
+          "index_url": "https://web.archive.org/web/20261118195349/https://www.cityofwestsacramento.org/government/departments/finance-department/financial-documents",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The same 2026-11-18 capture lists this as the first item under Budget. The link text is 2026-2027 Adopted Budget. The OpenBook page was not opened."
+        }
+      ],
+      "gaps": [
+        "The live city site was not opened. These rows are from a capture dated 2026-11-18, and neither file was opened."
+      ]
+    },
+    {
+      "id": "winters",
+      "name": "Winters",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 72326,
+      "ocd_id": "ocd-division/country:us/state:ca/place:winters",
+      "website": "https://www.cityofwinters.org/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "City of Winters 2024 ACFR",
+          "fiscal_period": "as of June 30, 2024",
+          "url": "https://www.cityofwinters.org/DocumentCenter/View/1794/City-of-Winters-2024---ACFR_F",
+          "index_url": "https://www.cityofwinters.org/222/Finance",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Finance page was opened. Under Reports, the first ACFR link uses this title. The file returned HTTP 200, content-type application/pdf, 1749846 bytes. The cover reads City of Winters, California, Annual Comprehensive Financial Report, as of June 30, 2024. Later pages were not read."
+        }
+      ],
+      "gaps": [
+        "The page titled 2026/27 Approved Fiscal Budget was opened. Its City Wide Financials story says the proposed 2026/27 budget. The Finance page's newest link that says Adopted is Adopted 2021-2022 Budget. That story was not opened."
+      ]
+    },
+    {
+      "id": "woodland",
+      "name": "Woodland",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 72459,
+      "ocd_id": "ocd-division/country:us/state:ca/place:woodland",
+      "website": "https://cityofwoodland.gov/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "2025 Annual Comprehensive Financial Report (PDF)",
+          "fiscal_period": "year ended June 30, 2025",
+          "url": "https://www.cityofwoodland.gov/ArchiveCenter/ViewFile/Item/189",
+          "index_url": "https://www.cityofwoodland.gov/Archive.aspx?AMID=37",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Financial Reports page links an ACFR archive. That archive's first link text is 2025 Annual Comprehensive Financial Report (PDF). The file returned HTTP 200, content-type application/pdf, 8119257 bytes. The download name is City of Woodland ACFR Final 7.21.26.pdf. The cover reads Annual Comprehensive Financial Report for the year ended June 30, 2025. Later pages were not read."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "ADOPTED BUDGET FISCAL YEAR 2025-26",
+          "fiscal_period": "FISCAL YEAR 2025-26",
+          "url": "https://www.cityofwoodland.gov/ArchiveCenter/ViewFile/Item/187",
+          "index_url": "https://www.cityofwoodland.gov/Archive.aspx?AMID=36",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Budget Archive was opened. Its first link text is 2025-26 Budget (PDF) and does not say adopted. The file returned HTTP 200, content-type application/pdf, 5903354 bytes. The download name is COW ADOPTED BUDGET FY26 v FINAL.pdf. The cover reads ADOPTED BUDGET, FISCAL YEAR 2025-26, and Final Adoption by City Council on June 17th, 2025. Later pages were not read."
+        }
+      ],
+      "gaps": []
+    }
+  ]
+}
