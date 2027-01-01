@@ -37,6 +37,8 @@ jobs:
         npm run validate:data
         npm run validate:coverage
         node scripts/check-election-coverage.cjs
+        npm run validate:baselines
+        node scripts/check-jurisdiction-coverage.cjs
     - name: "Build Jekyll site"
       run: bundle exec jekyll build
       env:

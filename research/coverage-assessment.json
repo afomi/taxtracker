@@ -1,0 +1,917 @@
+{
+  "definition_version": "0.1",
+  "as_of": "2026-12-02",
+  "national": {
+    "government_denominator": null,
+    "operative_levy_denominator": null,
+    "jurisdiction_coverage_percent": null,
+    "levy_coverage_percent": null,
+    "reason": "The dated nationwide government universe and source-reconciled levy baselines are not established."
+  },
+  "repository": {
+    "records": 22,
+    "active_records": 20,
+    "provisional_government_groups": 7,
+    "resolved_government_ids": 2,
+    "records_without_identity": 10,
+    "records_with_authority_url": 18,
+    "records_with_revenue_value": 1,
+    "note": "Record-field presence and provisional grouping are not proof of unique levies, verified legislation or national completeness."
+  },
+  "baselines": {
+    "declared": 2,
+    "source_reconciled_current": 0,
+    "note": "Declared baseline count is a workload denominator, not the national jurisdiction denominator.",
+    "governments": [
+      {
+        "id": "solano-ca-baseline",
+        "name": "Solano County",
+        "scope": {
+          "government_universe_edition": null,
+          "source_universe_version": "declared-source-families-v0.1-incomplete",
+          "lanes": [
+            "tax",
+            "other_charge"
+          ],
+          "territory": "Solano County imposing authority; resolve territorial reach separately for each levy. This seed is not a complete list of all governments serving residents."
+        },
+        "target_date": "2026-12-02",
+        "reviewed_through": null,
+        "status": "in_progress",
+        "current": false,
+        "review_due": null,
+        "families_reconciled": 0,
+        "families_required": 9,
+        "unresolved_candidates": 6
+      },
+      {
+        "id": "vacaville-ca-baseline",
+        "name": "Vacaville",
+        "scope": {
+          "government_universe_edition": null,
+          "source_universe_version": "declared-source-families-v0.1-incomplete",
+          "lanes": [
+            "tax",
+            "other_charge"
+          ],
+          "territory": "Vacaville imposing authority; resolve territorial reach separately for each levy. This seed is not a complete list of all governments serving residents."
+        },
+        "target_date": "2026-12-02",
+        "reviewed_through": null,
+        "status": "in_progress",
+        "current": false,
+        "review_due": null,
+        "families_reconciled": 0,
+        "families_required": 9,
+        "unresolved_candidates": 7
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "identity:unresolved:city:denver",
+      "priority": 1,
+      "kind": "identity_unresolved",
+      "subject": "Denver",
+      "action": "Resolve the imposing government and stable identity for 1 existing records; do not join solely on names."
+    },
+    {
+      "id": "identity:unresolved:county:los-angeles",
+      "priority": 1,
+      "kind": "identity_unresolved",
+      "subject": "Los Angeles County",
+      "action": "Resolve the imposing government and stable identity for 3 existing records; do not join solely on names."
+    },
+    {
+      "id": "identity:unresolved:federal:united-states",
+      "priority": 1,
+      "kind": "identity_unresolved",
+      "subject": "United States",
+      "action": "Resolve the imposing government and stable identity for 1 existing records; do not join solely on names."
+    },
+    {
+      "id": "identity:unresolved:state:california",
+      "priority": 1,
+      "kind": "identity_unresolved",
+      "subject": "California",
+      "action": "Resolve the imposing government and stable identity for 4 existing records; do not join solely on names."
+    },
+    {
+      "id": "identity:unresolved:state:colorado",
+      "priority": 1,
+      "kind": "identity_unresolved",
+      "subject": "Colorado",
+      "action": "Resolve the imposing government and stable identity for 1 existing records; do not join solely on names."
+    },
+    {
+      "id": "colorado-state-income-tax:authority",
+      "priority": 2,
+      "kind": "authority_url_missing",
+      "subject": "Individual Income Tax",
+      "action": "Open the complete defining instrument and record its exact citation and URL."
+    },
+    {
+      "id": "denver-lodgers-tax:authority",
+      "priority": 2,
+      "kind": "authority_url_missing",
+      "subject": "Lodger's Tax",
+      "action": "Open the complete defining instrument and record its exact citation and URL."
+    },
+    {
+      "id": "los-angeles-county-measure-h-homeless-services-sales-tax:authority",
+      "priority": 2,
+      "kind": "authority_url_missing",
+      "subject": "Measure H — Sales Tax for Homeless Services and Prevention",
+      "action": "Open the complete defining instrument and record its exact citation and URL."
+    },
+    {
+      "id": "solano-ca-baseline:gap:0",
+      "priority": 2,
+      "kind": "declared_gap",
+      "subject": "Solano County",
+      "action": "No complete applicable source-family inventory has been reviewed."
+    },
+    {
+      "id": "solano-ca-baseline:gap:1",
+      "priority": 2,
+      "kind": "declared_gap",
+      "subject": "Solano County",
+      "action": "Existing record rows have not been audited as distinct operative levy instances."
+    },
+    {
+      "id": "solano-ca-baseline:gap:2",
+      "priority": 2,
+      "kind": "declared_gap",
+      "subject": "Solano County",
+      "action": "No independent second review of a complete government baseline is recorded."
+    },
+    {
+      "id": "solano-ca-baseline:source:changes",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Solano County",
+      "action": "changes: Review all relevant enacted/proposed changes and implementation notices since the baseline cutoff, beyond the election batch."
+    },
+    {
+      "id": "solano-ca-baseline:source:collector_registers",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Solano County",
+      "action": "collector_registers: Reconcile collector and apportionment registers, keeping collector and imposing government separate."
+    },
+    {
+      "id": "solano-ca-baseline:source:enabling_authority",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Solano County",
+      "action": "enabling_authority: Review charter, state enabling law and delegated authority; identify the actual imposing body."
+    },
+    {
+      "id": "solano-ca-baseline:source:fees_assessments",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Solano County",
+      "action": "fees_assessments: Review adopted fee and assessment schedules; classify taxes and other charges separately."
+    },
+    {
+      "id": "solano-ca-baseline:source:independent_crosscheck",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Solano County",
+      "action": "independent_crosscheck: Obtain and reconcile an independent official levy inventory or finance-office confirmation; document its independence."
+    },
+    {
+      "id": "solano-ca-baseline:source:parcel_roll",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Solano County",
+      "action": "parcel_roll: Reconcile parcel-roll tax-rate-area components, voter debt and direct charges with each imposing authority."
+    },
+    {
+      "id": "solano-ca-baseline:source:revenue_accounts",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Solano County",
+      "action": "revenue_accounts: Crosswalk every relevant actual revenue account to levies or evidenced exclusions; investigate miscellaneous and aggregate lines."
+    },
+    {
+      "id": "solano-ca-baseline:source:tax_code",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Solano County",
+      "action": "tax_code: Walk the complete relevant code index and reconcile every levy chapter, including exceptions and cross-references."
+    },
+    {
+      "id": "solano-ca-baseline:source:uncodified_ordinances",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Solano County",
+      "action": "uncodified_ordinances: Reconcile the clerk’s ordinance/resolution register and amendments not yet codified through the target date."
+    },
+    {
+      "id": "solano-county-ca-library-transactions-and-use-tax:authority",
+      "priority": 2,
+      "kind": "authority_url_missing",
+      "subject": "Public Library Transactions and Use Tax",
+      "action": "Open the complete defining instrument and record its exact citation and URL."
+    },
+    {
+      "id": "vacaville-ca-baseline:gap:0",
+      "priority": 2,
+      "kind": "declared_gap",
+      "subject": "Vacaville",
+      "action": "No complete applicable source-family inventory has been reviewed."
+    },
+    {
+      "id": "vacaville-ca-baseline:gap:1",
+      "priority": 2,
+      "kind": "declared_gap",
+      "subject": "Vacaville",
+      "action": "Existing record rows have not been audited as distinct operative levy instances."
+    },
+    {
+      "id": "vacaville-ca-baseline:gap:2",
+      "priority": 2,
+      "kind": "declared_gap",
+      "subject": "Vacaville",
+      "action": "No independent second review of a complete government baseline is recorded."
+    },
+    {
+      "id": "vacaville-ca-baseline:source:changes",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Vacaville",
+      "action": "changes: Review all relevant enacted/proposed changes and implementation notices since the baseline cutoff, beyond the election batch."
+    },
+    {
+      "id": "vacaville-ca-baseline:source:collector_registers",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Vacaville",
+      "action": "collector_registers: Reconcile collector and apportionment registers, keeping collector and imposing government separate."
+    },
+    {
+      "id": "vacaville-ca-baseline:source:enabling_authority",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Vacaville",
+      "action": "enabling_authority: Review charter, state enabling law and delegated authority; identify the actual imposing body."
+    },
+    {
+      "id": "vacaville-ca-baseline:source:fees_assessments",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Vacaville",
+      "action": "fees_assessments: Review adopted fee and assessment schedules; classify taxes and other charges separately."
+    },
+    {
+      "id": "vacaville-ca-baseline:source:independent_crosscheck",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Vacaville",
+      "action": "independent_crosscheck: Obtain and reconcile an independent official levy inventory or finance-office confirmation; document its independence."
+    },
+    {
+      "id": "vacaville-ca-baseline:source:parcel_roll",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Vacaville",
+      "action": "parcel_roll: Reconcile parcel-roll tax-rate-area components, voter debt and direct charges with each imposing authority."
+    },
+    {
+      "id": "vacaville-ca-baseline:source:revenue_accounts",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Vacaville",
+      "action": "revenue_accounts: Crosswalk every relevant actual revenue account to levies or evidenced exclusions; investigate miscellaneous and aggregate lines."
+    },
+    {
+      "id": "vacaville-ca-baseline:source:tax_code",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Vacaville",
+      "action": "tax_code: Walk the complete relevant code index and reconcile every levy chapter, including exceptions and cross-references."
+    },
+    {
+      "id": "vacaville-ca-baseline:source:uncodified_ordinances",
+      "priority": 2,
+      "kind": "source_family_open",
+      "subject": "Vacaville",
+      "action": "uncodified_ordinances: Reconcile the clerk’s ordinance/resolution register and amendments not yet codified through the target date."
+    },
+    {
+      "id": "solano-ca-baseline:candidate:solano-county-ca-cannabis-business-tax",
+      "priority": 3,
+      "kind": "candidate_unresolved",
+      "subject": "Cannabis Business License Tax",
+      "action": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1."
+    },
+    {
+      "id": "solano-ca-baseline:candidate:solano-county-ca-documentary-transfer-tax",
+      "priority": 3,
+      "kind": "candidate_unresolved",
+      "subject": "Documentary Transfer Tax",
+      "action": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1."
+    },
+    {
+      "id": "solano-ca-baseline:candidate:solano-county-ca-library-transactions-and-use-tax",
+      "priority": 3,
+      "kind": "candidate_unresolved",
+      "subject": "Public Library Transactions and Use Tax",
+      "action": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1."
+    },
+    {
+      "id": "solano-ca-baseline:candidate:solano-existing-commercial-wind-tax",
+      "priority": 3,
+      "kind": "candidate_unresolved",
+      "subject": "Existing commercial wind-turbine business tax",
+      "action": "Measure E’s analysis identifies a continuing existing wind-turbine charge despite rejection of its proposed changes. Open the current code and reconcile it as a baseline candidate, rather than treating the failed proposal as an active new levy."
+    },
+    {
+      "id": "solano-ca-baseline:candidate:solano-lodging-tax",
+      "priority": 3,
+      "kind": "candidate_unresolved",
+      "subject": "Transient Occupancy Tax (unincorporated area)",
+      "action": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1."
+    },
+    {
+      "id": "solano-ca-baseline:candidate:solano-property-tax",
+      "priority": 3,
+      "kind": "candidate_unresolved",
+      "subject": "Property Tax (ad valorem, 1% general levy)",
+      "action": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1."
+    },
+    {
+      "id": "vacaville-ca-baseline:candidate:vacaville-business-license-tax",
+      "priority": 3,
+      "kind": "candidate_unresolved",
+      "subject": "Business License Tax",
+      "action": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1."
+    },
+    {
+      "id": "vacaville-ca-baseline:candidate:vacaville-combined-sales-and-use-tax",
+      "priority": 3,
+      "kind": "candidate_unresolved",
+      "subject": "Combined Sales and Use Tax (Vacaville)",
+      "action": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1."
+    },
+    {
+      "id": "vacaville-ca-baseline:candidate:vacaville-community-services-and-facilities-tax",
+      "priority": 3,
+      "kind": "candidate_unresolved",
+      "subject": "Community Services and Facilities Tax",
+      "action": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1."
+    },
+    {
+      "id": "vacaville-ca-baseline:candidate:vacaville-lodging-tax",
+      "priority": 3,
+      "kind": "candidate_unresolved",
+      "subject": "Transient Occupancy Tax (hotel tax)",
+      "action": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1."
+    },
+    {
+      "id": "vacaville-ca-baseline:candidate:vacaville-real-property-transfer-tax",
+      "priority": 3,
+      "kind": "candidate_unresolved",
+      "subject": "Real Property Transfer Tax",
+      "action": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1."
+    },
+    {
+      "id": "vacaville-ca-baseline:candidate:vacaville-transactions-and-use-tax",
+      "priority": 3,
+      "kind": "candidate_unresolved",
+      "subject": "Transactions and Use Tax",
+      "action": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1."
+    },
+    {
+      "id": "vacaville-ca-baseline:candidate:vacaville-uniform-local-sales-and-use-tax",
+      "priority": 3,
+      "kind": "candidate_unresolved",
+      "subject": "Uniform Local Sales and Use Tax",
+      "action": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1."
+    },
+    {
+      "id": "california-additional-personal-income-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Additional Personal Income Tax (income over $1,000,000)",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "california-additional-personal-income-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Additional Personal Income Tax (income over $1,000,000)",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "california-additional-personal-income-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Additional Personal Income Tax (income over $1,000,000)",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "california-fuel-excise-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Motor Vehicle Fuel Tax (gasoline excise)",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "california-fuel-excise-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Motor Vehicle Fuel Tax (gasoline excise)",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "california-fuel-excise-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Motor Vehicle Fuel Tax (gasoline excise)",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "california-personal-income-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Personal Income Tax",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "california-personal-income-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Personal Income Tax",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "california-personal-income-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Personal Income Tax",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "california-use-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Use Tax",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "california-use-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Use Tax",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "california-use-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Use Tax",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "colorado-state-income-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Individual Income Tax",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "colorado-state-income-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Individual Income Tax",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "colorado-state-income-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Individual Income Tax",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "denver-lodgers-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Lodger's Tax",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "denver-lodgers-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Lodger's Tax",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "denver-lodgers-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Lodger's Tax",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "los-angeles-county-measure-a-homelessness-sales-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Measure A — Affordable Housing, Homelessness Solutions and Prevention Ordinance (Sales Tax)",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "los-angeles-county-measure-a-homelessness-sales-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Measure A — Affordable Housing, Homelessness Solutions and Prevention Ordinance (Sales Tax)",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "los-angeles-county-measure-a-homelessness-sales-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Measure A — Affordable Housing, Homelessness Solutions and Prevention Ordinance (Sales Tax)",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "solano-county-ca-cannabis-business-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Cannabis Business License Tax",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "solano-county-ca-cannabis-business-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Cannabis Business License Tax",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "solano-county-ca-cannabis-business-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Cannabis Business License Tax",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "solano-county-ca-documentary-transfer-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Documentary Transfer Tax",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "solano-county-ca-documentary-transfer-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Documentary Transfer Tax",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "solano-county-ca-documentary-transfer-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Documentary Transfer Tax",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "solano-county-ca-library-transactions-and-use-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Public Library Transactions and Use Tax",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "solano-county-ca-library-transactions-and-use-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Public Library Transactions and Use Tax",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "solano-county-ca-library-transactions-and-use-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Public Library Transactions and Use Tax",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "solano-lodging-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Transient Occupancy Tax (unincorporated area)",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "solano-lodging-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Transient Occupancy Tax (unincorporated area)",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "solano-lodging-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Transient Occupancy Tax (unincorporated area)",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "solano-property-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Property Tax (ad valorem, 1% general levy)",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "solano-property-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Property Tax (ad valorem, 1% general levy)",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "solano-property-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Property Tax (ad valorem, 1% general levy)",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "united-states-federal-income-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Federal Individual Income Tax",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "united-states-federal-income-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Federal Individual Income Tax",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "united-states-federal-income-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Federal Individual Income Tax",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "vacaville-business-license-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Business License Tax",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "vacaville-business-license-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Business License Tax",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "vacaville-combined-sales-and-use-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Combined Sales and Use Tax (Vacaville)",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "vacaville-combined-sales-and-use-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Combined Sales and Use Tax (Vacaville)",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "vacaville-combined-sales-and-use-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Combined Sales and Use Tax (Vacaville)",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "vacaville-community-services-and-facilities-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Community Services and Facilities Tax",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "vacaville-community-services-and-facilities-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Community Services and Facilities Tax",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "vacaville-community-services-and-facilities-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Community Services and Facilities Tax",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "vacaville-lodging-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Transient Occupancy Tax (hotel tax)",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "vacaville-lodging-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Transient Occupancy Tax (hotel tax)",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "vacaville-lodging-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Transient Occupancy Tax (hotel tax)",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "vacaville-real-property-transfer-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Real Property Transfer Tax",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "vacaville-real-property-transfer-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Real Property Transfer Tax",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "vacaville-real-property-transfer-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Real Property Transfer Tax",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "vacaville-transactions-and-use-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Transactions and Use Tax",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "vacaville-transactions-and-use-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Transactions and Use Tax",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "vacaville-transactions-and-use-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Transactions and Use Tax",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    },
+    {
+      "id": "vacaville-uniform-local-sales-and-use-tax:collections",
+      "priority": 4,
+      "kind": "collections_not_recorded",
+      "subject": "Uniform Local Sales and Use Tax",
+      "action": "Find attributable actual collections for a named period; first establish which periods and reports apply."
+    },
+    {
+      "id": "vacaville-uniform-local-sales-and-use-tax:cost",
+      "priority": 4,
+      "kind": "administration_cost_not_recorded",
+      "subject": "Uniform Local Sales and Use Tax",
+      "action": "Find actual attributable costs; do not use a department budget or fee allowance as the actual cost."
+    },
+    {
+      "id": "vacaville-uniform-local-sales-and-use-tax:spending",
+      "priority": 4,
+      "kind": "charge_spending_not_recorded",
+      "subject": "Uniform Local Sales and Use Tax",
+      "action": "Trace documented destinations and expenditure, or record the supported pooled-fund boundary."
+    }
+  ],
+  "inputs": [
+    {
+      "path": "product-cycle/COVERAGE_DEFINITION.md",
+      "sha256": "5717e2341e3548a5e20c0253e57162a645b27eda0af6255cbed096b44fb15fa6"
+    },
+    {
+      "path": "schema/jurisdiction-coverage.schema.json",
+      "sha256": "218f4dd40050720cb826998a8ee40abe56e81dfe1d61ab63d1b3ce1424150875"
+    },
+    {
+      "path": "lib/assess-coverage.cjs",
+      "sha256": "6ea7f97579a40c6e48abbbfb3c083413e163cdb6465c585823f2251eda0d98c3"
+    },
+    {
+      "path": "_data/taxes/city/denver/lodgers-tax.json",
+      "sha256": "d1411780baedea810659000793095e6b41e939db9d4f51a52593cc3c89258aa4"
+    },
+    {
+      "path": "_data/taxes/city/vacaville/business-license-tax.json",
+      "sha256": "8e324b4d2cdf3c37138654213adb7bd19c2e87826374db1aff45fb68efce005a"
+    },
+    {
+      "path": "_data/taxes/city/vacaville/combined-sales-and-use-tax.json",
+      "sha256": "f7bd24f2ecc54a1cadc1ff4748567a6f6ad2d4adbf24039cb56cfda42091ef53"
+    },
+    {
+      "path": "_data/taxes/city/vacaville/community-services-and-facilities-tax.json",
+      "sha256": "74794cad380cfb293ec4c5ccdba98fca78278fb2106dd21ab153705a48a0f0d2"
+    },
+    {
+      "path": "_data/taxes/city/vacaville/lodging-tax.json",
+      "sha256": "828f24fb0b3800511ef5480f683d9b4699ffffcfe393c4199b8e607745ddbe52"
+    },
+    {
+      "path": "_data/taxes/city/vacaville/real-property-transfer-tax.json",
+      "sha256": "a903ec8fa55814e59e3224aff8faac92017e9aad5127dd2be818a43f6ff3dc30"
+    },
+    {
+      "path": "_data/taxes/city/vacaville/transactions-and-use-tax.json",
+      "sha256": "1651378d2e0b43b2506059a1ffb68962067982fad8bd5abfe3ed3af837b3b5f4"
+    },
+    {
+      "path": "_data/taxes/city/vacaville/uniform-local-sales-and-use-tax.json",
+      "sha256": "df631c80187e4fe2930d42f0121dbbee9fa8fd34964612540fe817fe95add2b5"
+    },
+    {
+      "path": "_data/taxes/county/los-angeles/measure-a-homelessness-sales-tax.json",
+      "sha256": "5f539f9d089d891ed6947faa73ef3f958a085260f48a56f14a69f8a9c1630a31"
+    },
+    {
+      "path": "_data/taxes/county/los-angeles/measure-er-health-services-sales-tax.json",
+      "sha256": "d43fa4258e6342af307ab4fffa12eb948f11f0dfefa19723991e3131d462facd"
+    },
+    {
+      "path": "_data/taxes/county/los-angeles/measure-h-homeless-services-sales-tax.json",
+      "sha256": "49e7c382a6c3a4eb97caef1b5b0706aaf5b964e3d74020b338b82288a97854c3"
+    },
+    {
+      "path": "_data/taxes/county/solano/lodging-tax.json",
+      "sha256": "f95b32568a8cb721123c07d3ba8c4a605ba992d8fa42672dab8f3a4b8d44ea07"
+    },
+    {
+      "path": "_data/taxes/county/solano/property-tax.json",
+      "sha256": "a916e63e05ef40b4c3b341ddc14f6307b1026a5df47a32f6117c37b1fb193901"
+    },
+    {
+      "path": "_data/taxes/county/solano/solano-county-ca-cannabis-business-tax.json",
+      "sha256": "c008dca251351b66e819e518ae77cd2852d4e47c6b5195bc3b5db79b47989c63"
+    },
+    {
+      "path": "_data/taxes/county/solano/solano-county-ca-documentary-transfer-tax.json",
+      "sha256": "2a80042825e2eae189f2ed437bf68932bca826d815e7658191d51e59cc78a54e"
+    },
+    {
+      "path": "_data/taxes/county/solano/solano-county-ca-library-transactions-and-use-tax.json",
+      "sha256": "bd379683cec28af568e1694aa84cafac101309996725ac6f7b03ebab7df445fb"
+    },
+    {
+      "path": "_data/taxes/federal/united-states/federal-income-tax.json",
+      "sha256": "d001dd03756320a8717404c8a7920a18cb57f357e06d709daabb947024e8553a"
+    },
+    {
+      "path": "_data/taxes/state/california/additional-personal-income-tax.json",
+      "sha256": "db4a7de7d6aeaba0f71338267f2c9d88d6490c79026feca92bc07191c456102b"
+    },
+    {
+      "path": "_data/taxes/state/california/fuel-excise-tax.json",
+      "sha256": "5ee7c13ecfc22f28724a19abaa0a2c9aeb17dc6e8c947e0437bcd47a178f88ce"
+    },
+    {
+      "path": "_data/taxes/state/california/personal-income-tax.json",
+      "sha256": "f1190b2cf187043cf5e8c61585369cbe7313189ab994dd0eaab5a10df1bacc85"
+    },
+    {
+      "path": "_data/taxes/state/california/use-tax.json",
+      "sha256": "8c0554d325902b5147939bdbfa1dbaadb3ad979ada1f59ab21c71f7e7860098a"
+    },
+    {
+      "path": "_data/taxes/state/colorado/state-income-tax.json",
+      "sha256": "b82e6cabfe30f1b5066f261b3ad4e4001e342af808b6ab795c8abf5e82273967"
+    },
+    {
+      "path": "_data/jurisdiction_coverage/solano.json",
+      "sha256": "dcbc00cd9afe250e9ba9517741495caa1084f88b9b3b088704526e1e01c1015e"
+    },
+    {
+      "path": "_data/jurisdiction_coverage/vacaville.json",
+      "sha256": "7ee39a8883f71d2016fd6818bb5ab6d26bdc2ac0bdfaba2bf07884ccccad751e"
+    }
+  ]
+}
