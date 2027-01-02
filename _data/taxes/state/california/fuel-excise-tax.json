@@ -17,7 +17,7 @@
     "state_abbr": "CA"
   },
   "name": "Motor Vehicle Fuel Tax (gasoline excise)",
-  "notes": "A per-gallon excise tax, adjusted each July 1 by the change in the California Consumer Price Index as the statute directs. The rate for July 2025 through June 2026 was $0.612 per gallon. Sales tax on fuel is a separate levy. Revenue collected has not yet been sourced.",
+  "notes": "A per-gallon excise tax, adjusted each July 1 by the change in the California Consumer Price Index as the statute directs. The rate for July 2025 through June 2026 was $0.612 per gallon. Sales tax on fuel is a separate levy, and CDTFA adds applicable district taxes that differ by place. The federal gasoline excise and the California diesel fuel tax are separate levies. Revenue collected has not yet been sourced.",
   "rates": [
     {
       "applies_to": "each gallon of gasoline, July 1, 2026 through June 30, 2027",
@@ -41,5 +41,5 @@
   ],
   "status": "active",
   "type": "excise",
-  "updated_at": "2026-10-02"
+  "updated_at": "2027-01-01"
 }
