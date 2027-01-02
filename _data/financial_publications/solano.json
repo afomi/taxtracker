@@ -1,0 +1,212 @@
+{
+  "id": "solano-ca-financial-publications",
+  "reviewed_at": "2026-12-30",
+  "roster": {
+    "name": "California Roster 2025, Incorporated Cities and Town Officials",
+    "url": "https://admin.cdn.sos.ca.gov/ca-roster/2025/cities-towns.pdf",
+    "review_scope": "Word positions were read from the roster PDF and split into the two columns. Every entry whose county line is this county is included. Bare hosts were given an https scheme. The roster is the city list, not a financial report."
+  },
+  "county": {
+    "name": "Solano",
+    "jurisdictional_id": 2532,
+    "ocd_id": "ocd-division/country:us/state:ca/county:solano"
+  },
+  "limits": "This register lists the incorporated cities and the county from the California Roster 2025, plus the county government. A row records an ACFR or adopted budget only when that page or file was opened on 2026-12-30. An index link is not a reading of the revenue schedules. A budget line is not a tax. Special districts are outside this pass.",
+  "governments": [
+    {
+      "id": "solano-county",
+      "name": "Solano County",
+      "level": "county",
+      "roster_kind": "county",
+      "jurisdictional_id": 2532,
+      "ocd_id": "ocd-division/country:us/state:ca/county:solano",
+      "website": "https://www.solanocounty.gov/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "2024/25 Annual Comprehensive Financial Report (ACFR)",
+          "fiscal_period": "fiscal year ended June 30, 2025",
+          "url": "https://content.solanocounty.gov/sites/default/files/2026-02/2025_ACFR_FINAL_v2.pdf",
+          "index_url": "https://www.solanocounty.gov/government/auditor-controller/finance-reports",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Auditor-Controller finance-reports page was opened. Its first ACFR link uses this title. The PDF returned HTTP 200, content-type application/pdf, 6902540 bytes. Cover text read: Annual Comprehensive Financial Report for the fiscal year ended June 30, 2025. Revenue schedules were not extracted."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "Adopted Budget",
+          "fiscal_period": "FY2026/27",
+          "url": "https://content.solanocounty.gov/sites/default/files/2026-10/FY2026-27_Adopted_Budget_FINAL.pdf",
+          "index_url": "https://www.solanocounty.gov/government/county-administrators-office/financial-documents/budget-documents",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The County Administrator budget-documents page was opened. Under the heading FY2026/27 Budget Documents, the link text is Adopted Budget. The PDF returned HTTP 200, content-type application/pdf, 11252828 bytes. The book was not read page by page."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "benicia",
+      "name": "Benicia",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 42480,
+      "ocd_id": "ocd-division/country:us/state:ca/place:benicia",
+      "website": "https://ci.benicia.ca.us/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "Benicia 2025 ACFR",
+          "fiscal_period": "FY Ending June 30, 2025",
+          "url": "https://www.ci.benicia.ca.us/vertical/sites/%7BF991A639-AAED-4E1A-9735-86EA195E2C8D%7D/uploads/2025_City_of_Benicia_ACFR.pdf",
+          "index_url": "https://www.ci.benicia.ca.us/index.asp?SEC=801B53CB-FFE2-4AC7-AD22-6B3E43FF3011&DE=1CC8CE70-B294-4710-942D-E7681586F6BF",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Finance page links Annual Comprehensive Financial Report (ACFR). That index was opened. Its first link text is Benicia 2025 ACFR, FY Ending June 30, 2025. A range request returned HTTP 206, content-type application/pdf, and the bytes begin with %PDF-1.7. The file is 2256551 bytes. The interior was not read."
+        }
+      ],
+      "gaps": [
+        "The Finance page links a 2025-2027 Biennial Budget. That page was opened. It presents the biennial budget for Fiscal Years 2025-26 and 2026-27 and links an OpenGov book. The book page title is FY26 & 27 Online Budget Book, and the page says Preview link expired. It does not say the book is the adopted budget, and the book text did not load."
+      ]
+    },
+    {
+      "id": "dixon",
+      "name": "Dixon",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 47882,
+      "ocd_id": "ocd-division/country:us/state:ca/place:dixon",
+      "website": "https://cityofdixonca.gov/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "Most Recent Financial Audit Report (PDF)",
+          "fiscal_period": null,
+          "url": "https://www.cityofdixonca.gov/media/Finance/city-of-dixon-2025---acfr-1.pdf",
+          "index_url": "https://www.cityofdixonca.gov/budget",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The city finance page was opened. The link sits under the heading City Annual Comprehensive Financial Report (ACFR). The link text does not state a year. The file name contains 2025. The PDF returned HTTP 200, application/pdf, 28311552 bytes. The year inside the PDF was not read."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "Most Recent Adopted Budget (PDF)",
+          "fiscal_period": null,
+          "url": "https://www.cityofdixonca.gov/media/Finance/FY27%20Adopted%20Budget-Final.pdf",
+          "index_url": "https://www.cityofdixonca.gov/budget",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The same finance page links Most Recent Adopted Budget (PDF). The link text does not state a fiscal year. The file name is FY27 Adopted Budget-Final.pdf. The PDF returned HTTP 200, application/pdf, 64976379 bytes. The year inside the PDF was not read."
+        }
+      ],
+      "gaps": [
+        "The two newest links do not print a fiscal year. The years inside the PDFs were not read."
+      ]
+    },
+    {
+      "id": "fairfield",
+      "name": "Fairfield",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 49599,
+      "ocd_id": "ocd-division/country:us/state:ca/place:fairfield",
+      "website": "https://www.fairfield.ca.gov",
+      "documents": [],
+      "gaps": [
+        "No finance page was opened on 2026-12-30. This government is listed because the California Roster 2025 places it in this county."
+      ]
+    },
+    {
+      "id": "rio-vista",
+      "name": "Rio Vista",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 64989,
+      "ocd_id": "ocd-division/country:us/state:ca/place:rio_vista",
+      "website": "https://www.riovistacity.com",
+      "documents": [],
+      "gaps": [
+        "No finance page was opened on 2026-12-30. This government is listed because the California Roster 2025 places it in this county."
+      ]
+    },
+    {
+      "id": "suisun-city",
+      "name": "Suisun City",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 68515,
+      "ocd_id": "ocd-division/country:us/state:ca/place:suisun_city",
+      "website": "https://www.suisun.com",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "2024-25 ACFR",
+          "fiscal_period": "2024-25",
+          "url": "https://www.suisun.com/files/sharedassets/suisuncity/v/1/departments/finance-department/documents/financial-statements/24-25-reports/2024-25-city-of-suisun-city-acfr_callp-final.pdf",
+          "index_url": "https://www.suisun.com/Departments/Finance-Department/Financial-Statements",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The Financial Statements page was opened. The first link text is 2024-25 ACFR. A direct request for that PDF returned HTTP 403, so the file was not read."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "FY 2022-23 Adopted Budget",
+          "fiscal_period": "FY 2022-23",
+          "url": "https://www.suisun.com/files/sharedassets/suisuncity/v/3/departments/finance-department/documents/annual-budgets/fy-2022-23-adopted-budget.pdf",
+          "index_url": "https://www.suisun.com/Departments/Finance-Department/Past-Budgets",
+          "opened": "index",
+          "latest": false,
+          "review_scope": "The Past Budgets page was opened. Its newest adopted-budget link uses this title. A direct request for the PDF returned HTTP 403. This is not recorded as the latest budget."
+        }
+      ],
+      "gaps": [
+        "The finance page links a ClearGov Current Budget that returned no readable text. The newest adopted-budget PDF on the Past Budgets page is FY 2022-23, so the current adopted budget is still unknown."
+      ]
+    },
+    {
+      "id": "vacaville",
+      "name": "Vacaville",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 70118,
+      "ocd_id": "ocd-division/country:us/state:ca/place:vacaville",
+      "website": "https://www.cityofvacaville.gov/",
+      "documents": [],
+      "gaps": [
+        "No finance page was opened on 2026-12-30. This government is listed because the California Roster 2025 places it in this county."
+      ]
+    },
+    {
+      "id": "vallejo",
+      "name": "Vallejo",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 70166,
+      "ocd_id": "ocd-division/country:us/state:ca/place:vallejo",
+      "website": "https://www.cityofvallejo.net",
+      "documents": [
+        {
+          "role": "adopted_budget",
+          "title": "FY 26-2027 Adopted Budget",
+          "fiscal_period": "FY 26-2027",
+          "url": "https://www.cityofvallejo.net/common/pages/GetFile.ashx?key=roFGARd%2f",
+          "index_url": "https://www.cityofvallejo.net/our_city/departments_divisions/finance_department/budget",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The city budget page was opened. The link text is FY 26-2027 Adopted Budget. The Finance Department page uses the link text FY 2026-27 Adopted Budget for the same URL. The URL returned HTTP 200, content-type application/pdf, 83831770 bytes, and the file begins with %PDF-1.6. The book was not read."
+        },
+        {
+          "role": "acfr",
+          "title": "FY 2024-25 Annual Comprehensive Financial Report for the Fiscal Year Ended June 30, 2025",
+          "fiscal_period": "Fiscal Year Ended June 30, 2025",
+          "url": "https://www.cityofvallejo.net/common/pages/GetFile.ashx?key=o1lDAR%2bn",
+          "index_url": "https://www.cityofvallejo.net/our_city/departments_divisions/finance_department",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Finance Department page was opened. The link text is FY 2024-25 Annual Comprehensive Financial Report for the Fiscal Year Ended June 30, 2025. The URL returned HTTP 200, content-type application/pdf, 6653470 bytes, and the file begins with %PDF-1.4. The interior was not read."
+        }
+      ],
+      "gaps": []
+    }
+  ]
+}

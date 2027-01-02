@@ -1,0 +1,187 @@
+{
+  "id": "napa-ca-financial-publications",
+  "reviewed_at": "2026-12-30",
+  "roster": {
+    "name": "California Roster 2025, Incorporated Cities and Town Officials",
+    "url": "https://admin.cdn.sos.ca.gov/ca-roster/2025/cities-towns.pdf",
+    "review_scope": "Word positions were read from the roster PDF and split into the two columns. Every entry whose county line is this county is included. Bare hosts were given an https scheme. The roster is the city list, not a financial report."
+  },
+  "county": {
+    "name": "Napa",
+    "jurisdictional_id": 2617,
+    "ocd_id": "ocd-division/country:us/state:ca/county:napa"
+  },
+  "limits": "This register lists the incorporated cities and the county from the California Roster 2025, plus the county government. A row records an ACFR or adopted budget only when that page or file was opened on 2026-12-30. An index link is not a reading of the revenue schedules. A budget line is not a tax. Special districts are outside this pass.",
+  "governments": [
+    {
+      "id": "napa-county",
+      "name": "Napa County",
+      "level": "county",
+      "roster_kind": "county",
+      "jurisdictional_id": 2617,
+      "ocd_id": "ocd-division/country:us/state:ca/county:napa",
+      "website": "https://www.napacounty.gov/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "Annual Comprehensive Financial Report for Fiscal Year 2024-2025",
+          "fiscal_period": "fiscal year ended June 30, 2025",
+          "url": "https://www.napacounty.gov/ArchiveCenter/ViewFile/Item/1124",
+          "index_url": null,
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "Cover text and the Auditor-Controller transmittal were read from this file. The transmittal is dated January 15, 2026 and submits the ACFR for the fiscal year ended June 30, 2025. A direct request for the same URL later returned HTTP 403. The financial-reports index returned a challenge page and was not used. Revenue schedules were not extracted."
+        }
+      ],
+      "gaps": [
+        "The budget page at https://www.napacounty.gov/423/Budget was opened. It links an Adopted Budget archive and says the Board is expected to approve the FY 2026-27 budget on June 23. The archive page returned a challenge, so the latest adopted budget file was not opened."
+      ]
+    },
+    {
+      "id": "american-canyon",
+      "name": "American Canyon",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 40852,
+      "ocd_id": "ocd-division/country:us/state:ca/place:american_canyon",
+      "website": "https://www.americancanyon.gov/Home",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "City's Annual Comprehensive Financial Report (ACFR)",
+          "fiscal_period": null,
+          "url": "https://www.americancanyon.gov/files/assets/city/v/1/documents/finance/acfr/fy-2024-25-city-of-american-canyon-acfr-1.pdf",
+          "index_url": "https://www.americancanyon.gov/Work/Finance/American-Canyon-Budget-Overview",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The budget-overview page was opened. The link text is City's Annual Comprehensive Financial Report (ACFR). The link text does not print a year. The file name contains fy-2024-25. A direct request for the PDF returned HTTP 403. The interior was not read."
+        }
+      ],
+      "gaps": [
+        "The Financial Reports page links Annual Comprehensive Financial Report to a Laserfiche folder. That folder's file list was not opened, so this PDF is not confirmed as the newest file there.",
+        "The Financial Reports page links Fiscal Year 2026/27 Annual Budget. The link text does not say adopted. That book was not opened."
+      ]
+    },
+    {
+      "id": "calistoga",
+      "name": "Calistoga",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 44381,
+      "ocd_id": "ocd-division/country:us/state:ca/place:calistoga",
+      "website": "https://www.calistogaca.gov/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "2021 CAFR",
+          "fiscal_period": "2021",
+          "url": "https://www.calistogaca.gov/files/assets/city/v/1/administrative-services/documents/acfr/city-calistoga-acfr-2021-6.pdf",
+          "index_url": "https://www.calistogaca.gov/Government/City-Budgets/Financial-Reporting",
+          "opened": "index",
+          "latest": false,
+          "review_scope": "The Financial Reporting page was opened under the heading Annual Financial Reports. The newest link labeled CAFR is 2021 CAFR. A direct request for the PDF returned HTTP 403. The interior was not read."
+        }
+      ],
+      "gaps": [
+        "The same page lists 2024 AFR, 2023 AFR, and 2022 AFR above the 2021 CAFR. Those links are not labeled ACFR or CAFR. Their PDFs were not opened.",
+        "The Current and Previous Budget Documents page lists Fiscal Year 2026-27 Operating and Capital Improvement Budgets. Its file title is FY 26-27 Budget Book - Final Draft 06.30.26.pdf. The page does not call that book adopted. The FY 2025-26 file title includes the word Adopted. That PDF returned HTTP 403 and was not read."
+      ]
+    },
+    {
+      "id": "napa",
+      "name": "Napa",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 60276,
+      "ocd_id": "ocd-division/country:us/state:ca/place:napa",
+      "website": "https://www.cityofnapa.org",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "Annual Comprehensive Financial Report - Fiscal Year 2026 (PDF)",
+          "fiscal_period": "Fiscal Year 2026",
+          "url": "https://www.cityofnapa.org/ArchiveCenter/ViewFile/Item/269",
+          "index_url": "https://www.cityofnapa.org/Archive.aspx?AMID=47",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Finance Department Annual Comprehensive Financial Report archive was opened. Its first link uses this title. The file returned HTTP 206, content-type application/pdf, 39885260 bytes, and begins with %PDF-1.4. The download name is !!FY25-26 ACFR Final.pdf. The archive label and the download name do not use the same year wording. The interior was not read."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "Adopted Budget - FY 2025/26 and FY 2026/27",
+          "fiscal_period": "FY 2025/26 and FY 2026/27",
+          "url": "https://stories.opengov.com/napaca/99225d34-26aa-4f03-bb23-f60da21215ae/published/-30okd7mZ?currentPageId=67c0aad16d0ebd201e16297d",
+          "index_url": "https://www.cityofnapa.org/Archive.aspx?AMID=36",
+          "opened": "index",
+          "latest": true,
+          "review_scope": "The City Budget archive was opened. Its first adopted item uses this title. The item page links an OpenGov book. The book page title is FY2025/26 and 2026/27 Budget Book, and its contents include a section named From Proposed to Adopted. The page also says Preview link expired, so the book text was not read. A newer archive item, Fiscal Year 2026-2027 Mid-Cycle Budget (PDF), is not labeled adopted and was not opened."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "st-helena",
+      "name": "St. Helena",
+      "level": "city",
+      "roster_kind": "city",
+      "jurisdictional_id": 67931,
+      "ocd_id": "ocd-division/country:us/state:ca/place:st_helena",
+      "website": "https://www.cityofsthelena.gov/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "Financial Report Ending June 30, 2025 (PDF)",
+          "fiscal_period": "Ending June 30, 2025",
+          "url": "https://www.cityofsthelena.gov/ArchiveCenter/ViewFile/Item/710",
+          "index_url": "https://www.cityofsthelena.gov/Archive.aspx?AMID=37",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The archive heading is Annual Comprehensive Financial Reports. The first link uses this title. The file returned HTTP 200, content-type application/pdf, 10499611 bytes, and begins with %PDF-1.6. The download name is City of St Helena Final Audit Report_06.30.2025.pdf. The interior was not read."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "2025 to 2026 and 2026 to 2027 Fiscal Year Operating and CIP Budget (PDF)",
+          "fiscal_period": "2025 to 2026 and 2026 to 2027",
+          "url": "https://www.cityofsthelena.gov/ArchiveCenter/ViewFile/Item/625",
+          "index_url": "https://www.cityofsthelena.gov/Archive.aspx?AMID=38",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Operating Budgets archive was opened. The first link uses this title and does not say adopted. The file returned HTTP 200, content-type application/pdf, 470384996 bytes, and begins with %PDF-1.7. The download name is FY 26 and FY 27 Adopted Budget.pdf. The interior was not read."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "yountville",
+      "name": "Yountville",
+      "level": "city",
+      "roster_kind": "town",
+      "jurisdictional_id": 72788,
+      "ocd_id": "ocd-division/country:us/state:ca/place:yountville",
+      "website": "https://www.townofyountville.gov/",
+      "documents": [
+        {
+          "role": "acfr",
+          "title": "Annual Comprehensive Financial Report for Fiscal Year Ended June 30, 2026",
+          "fiscal_period": "Fiscal Year Ended June 30, 2026",
+          "url": "https://www.townofyountville.gov/DocumentCenter/View/4706/UPDATED-2025-26-Town-of-Yountville-ACFR_CALLP---121726",
+          "index_url": "https://www.townofyountville.gov/180/Annual-Comprehensive-Financial-Report-An",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Annual Comprehensive Financial Report page was opened. It says to view the Annual Comprehensive Financial Report for Fiscal Year Ended June 30, 2026. The file returned HTTP 200, content-type application/pdf, 15318534 bytes, and begins with %PDF-1.7. The download name is 1. UPDATED 2025-26 Town of Yountville ACFR_CALLP - 12.17.26.pdf. The page and the download name do not use the same year wording. The interior was not read."
+        },
+        {
+          "role": "adopted_budget",
+          "title": "Adopted Biennial Budget for Fiscal Years 2026/2027 and 2027/2028",
+          "fiscal_period": "Fiscal Years 2026/2027 and 2027/2028",
+          "url": "https://www.townofyountville.gov/DocumentCenter/View/4066",
+          "index_url": "https://www.townofyountville.gov/190/Budgets",
+          "opened": "pdf",
+          "latest": true,
+          "review_scope": "The Budgets page was opened. The heading is Adopted Biennial Budget for Fiscal Years 2026/2027 and 2027/2028. The PDF link text is Adopted Budget Document (PDF). The file returned HTTP 200, content-type application/pdf, 117639791 bytes, and begins with %PDF-1.7. The download name is Adopted Budget Document for PRINTING.pdf. The interior was not read."
+        }
+      ],
+      "gaps": []
+    }
+  ]
+}

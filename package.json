@@ -9,7 +9,7 @@
     "d3": "^7.9.0",
     "d3-sankey": "^0.12.3",
     "fast-glob": "^3.3.3",
-    "globby": "^14.0.2",
+    "globby": "^17.0.0",
     "tailwindcss": "^4.1.14"
   },
   "scripts": {
@@ -18,6 +18,9 @@
     "validate:data": "node lib/build-tax-data-file.cjs --check",
     "build:coverage": "node lib/build-election-coverage.cjs",
     "validate:coverage": "node lib/build-election-coverage.cjs --check",
+    "assess:coverage": "node lib/assess-coverage.cjs",
+    "validate:baselines": "node lib/assess-coverage.cjs --check",
+    "validate:publications": "node scripts/check-financial-publications.cjs",
     "new:tax": "node lib/new-tax.cjs",
     "build:css": "npx @tailwindcss/cli -i ./assets/css/main.css -o ./assets/css/styles.css --minify",
     "watch:css": "npx @tailwindcss/cli -i ./assets/css/main.css -o ./assets/css/styles.css --watch",

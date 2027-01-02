@@ -9,3 +9,8 @@ vendor
 
 # Private outreach material — contact info, never published or committed
 _outreach/
+
+# Source PDFs stay local. Jekyll would publish a PDF at the repo root,
+# and the files are too large for git history. Ryan decides whether to delete them.
+/*.pdf
+/sources/

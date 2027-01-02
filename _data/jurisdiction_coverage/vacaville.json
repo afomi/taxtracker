@@ -1,0 +1,167 @@
+{
+  "id": "vacaville-ca-baseline",
+  "definition_version": "0.1",
+  "jurisdiction": {
+    "name": "Vacaville",
+    "jurisdictional_id": 70118,
+    "ocd_id": "ocd-division/country:us/state:ca/place:vacaville"
+  },
+  "target_date": "2026-12-02",
+  "status": "in_progress",
+  "reviewed_through": null,
+  "review_due": null,
+  "reviewed_by": null,
+  "second_reviewed_by": null,
+  "source_families": {
+    "enabling_authority": {
+      "status": "not_reviewed",
+      "covered_through": null,
+      "sources": [],
+      "notes": "No complete source-family reconciliation has been recorded under definition 0.1.",
+      "next_action": "Review charter, state enabling law and delegated authority; identify the actual imposing body."
+    },
+    "tax_code": {
+      "status": "in_progress",
+      "covered_through": null,
+      "sources": [],
+      "notes": "Individual defining instruments are cited by existing tax records. This does not establish that the complete code/index and all cross-references were reviewed.",
+      "next_action": "Walk the complete relevant code index and reconcile every levy chapter, including exceptions and cross-references."
+    },
+    "uncodified_ordinances": {
+      "status": "not_reviewed",
+      "covered_through": null,
+      "sources": [],
+      "notes": "No complete source-family reconciliation has been recorded under definition 0.1.",
+      "next_action": "Reconcile the clerk’s ordinance/resolution register and amendments not yet codified through the target date."
+    },
+    "fees_assessments": {
+      "status": "not_reviewed",
+      "covered_through": null,
+      "sources": [],
+      "notes": "No complete source-family reconciliation has been recorded under definition 0.1.",
+      "next_action": "Review adopted fee and assessment schedules; classify taxes and other charges separately."
+    },
+    "parcel_roll": {
+      "status": "not_reviewed",
+      "covered_through": null,
+      "sources": [],
+      "notes": "No complete source-family reconciliation has been recorded under definition 0.1.",
+      "next_action": "Reconcile parcel-roll tax-rate-area components, voter debt and direct charges with each imposing authority."
+    },
+    "revenue_accounts": {
+      "status": "in_progress",
+      "covered_through": null,
+      "sources": [],
+      "notes": "Selected ACFR/budget schedules were opened in earlier charge research. No complete revenue-account-to-levy crosswalk exists.",
+      "next_action": "Crosswalk every relevant actual revenue account to levies or evidenced exclusions; investigate miscellaneous and aggregate lines."
+    },
+    "collector_registers": {
+      "status": "not_reviewed",
+      "covered_through": null,
+      "sources": [],
+      "notes": "No complete source-family reconciliation has been recorded under definition 0.1.",
+      "next_action": "Reconcile collector and apportionment registers, keeping collector and imposing government separate."
+    },
+    "changes": {
+      "status": "in_progress",
+      "covered_through": null,
+      "sources": [
+        {
+          "name": "Solano November 2026 election index",
+          "url": "https://www.solanocounty.gov/government/registrar-voters/current-election-information",
+          "reviewed_at": "2026-12-02",
+          "review_scope": "Local measure list and supporting documents for the bounded election register; not all legal changes or existing charges."
+        }
+      ],
+      "notes": "The November 2026 local-election register is reconciled with its explicit gaps. Uncodified local enactments and the full change history remain unreviewed.",
+      "next_action": "Review all relevant enacted/proposed changes and implementation notices since the baseline cutoff, beyond the election batch."
+    },
+    "independent_crosscheck": {
+      "status": "not_reviewed",
+      "covered_through": null,
+      "sources": [],
+      "notes": "No complete source-family reconciliation has been recorded under definition 0.1.",
+      "next_action": "Obtain and reconcile an independent official levy inventory or finance-office confirmation; document its independence."
+    }
+  },
+  "candidates": [
+    {
+      "id": "vacaville-business-license-tax",
+      "name": "Business License Tax",
+      "record_id": "vacaville-business-license-tax",
+      "classification": "unresolved",
+      "disposition": "linked",
+      "reason": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1.",
+      "sources": []
+    },
+    {
+      "id": "vacaville-combined-sales-and-use-tax",
+      "name": "Combined Sales and Use Tax (Vacaville)",
+      "record_id": "vacaville-combined-sales-and-use-tax",
+      "classification": "unresolved",
+      "disposition": "linked",
+      "reason": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1.",
+      "sources": []
+    },
+    {
+      "id": "vacaville-community-services-and-facilities-tax",
+      "name": "Community Services and Facilities Tax",
+      "record_id": "vacaville-community-services-and-facilities-tax",
+      "classification": "unresolved",
+      "disposition": "linked",
+      "reason": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1.",
+      "sources": []
+    },
+    {
+      "id": "vacaville-lodging-tax",
+      "name": "Transient Occupancy Tax (hotel tax)",
+      "record_id": "vacaville-lodging-tax",
+      "classification": "unresolved",
+      "disposition": "linked",
+      "reason": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1.",
+      "sources": []
+    },
+    {
+      "id": "vacaville-real-property-transfer-tax",
+      "name": "Real Property Transfer Tax",
+      "record_id": "vacaville-real-property-transfer-tax",
+      "classification": "unresolved",
+      "disposition": "linked",
+      "reason": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1.",
+      "sources": []
+    },
+    {
+      "id": "vacaville-transactions-and-use-tax",
+      "name": "Transactions and Use Tax",
+      "record_id": "vacaville-transactions-and-use-tax",
+      "classification": "unresolved",
+      "disposition": "linked",
+      "reason": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1.",
+      "sources": []
+    },
+    {
+      "id": "vacaville-uniform-local-sales-and-use-tax",
+      "name": "Uniform Local Sales and Use Tax",
+      "record_id": "vacaville-uniform-local-sales-and-use-tax",
+      "classification": "unresolved",
+      "disposition": "linked",
+      "reason": "Existing record linked as a candidate. Confirm unique levy identity, tax/other-charge/context classification, legal time scope and completeness against independent indexes under definition 0.1.",
+      "sources": []
+    }
+  ],
+  "blocking_gaps": [
+    "No complete applicable source-family inventory has been reviewed.",
+    "Existing record rows have not been audited as distinct operative levy instances.",
+    "No independent second review of a complete government baseline is recorded."
+  ],
+  "empty_assessment": null,
+  "scope": {
+    "government_universe_edition": null,
+    "source_universe_version": "declared-source-families-v0.1-incomplete",
+    "lanes": [
+      "tax",
+      "other_charge"
+    ],
+    "territory": "Vacaville imposing authority; resolve territorial reach separately for each levy. This seed is not a complete list of all governments serving residents."
+  }
+}

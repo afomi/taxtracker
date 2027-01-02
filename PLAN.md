@@ -18,12 +18,24 @@ The glossary at `/taxes/text/` is a wall of type names, not this inventory.
 
 ## Now
 
-**Active: a repeatable coverage program (2026-12-02).**
-The working method is [product-cycle/COVERAGE_STRATEGY.md](product-cycle/COVERAGE_STRATEGY.md): maintain a broad discovery queue, then reconcile bounded jurisdiction batches against official indexes and follow their money over subsequent reporting periods. Identification, legislation, collections, administration cost and expenditure coverage are measured independently.
+**Active: financial publications for Solano, Napa, Yolo, and Contra Costa (2026-12-30).**
+The California Roster 2025 city list for those four counties, plus each county government, is in `_data/financial_publications/`.
+A row records an ACFR or an adopted budget only when that page or file was opened on 2026-12-30.
+An index link is not a reading of the revenue schedules.
+A budget line is not a tax, and it does not become a tax record.
+Wayback captures are labeled with their capture date.
+A live page that was not opened stays unknown.
+Run `npm run validate:publications`.
+This register does not close a jurisdiction baseline.
+
+**Coverage program (2026-12-02).**
+The versioned [coverage definition](product-cycle/COVERAGE_DEFINITION.md) now distinguishes the nationwide government universe, unique operative levies, source-reconciled local baselines, financial evidence and freshness. [Baseline ledgers](_data/jurisdiction_coverage/) seed Vacaville/Solano without falsely closing their existing-charge inventories. Run `npm run assess:coverage -- --as-of YYYY-MM-DD` to validate and generate the next work queue; add `--write` to update the [assessment](research/coverage-assessment.md). National jurisdiction and levy denominators remain unknown. The [GatherEx integration proposal](product-cycle/GATHER_INTEGRATION.md) is grounded in the sibling codebase and does not activate workers or change that project.
+
+The working method is [product-cycle/COVERAGE_STRATEGY.md](product-cycle/COVERAGE_STRATEGY.md): maintain a broad discovery queue, then reconcile bounded jurisdiction batches against official indexes and follow their money over subsequent reporting periods. Identification, legislation, collections, administration cost and expenditure coverage are measured independently. The plain-language scope is [product-cycle/THE_PATH.md](product-cycle/THE_PATH.md): theory, the letter of the tax, the offices that handle it, then allocation and spending. Legislative coverage and budget-document coverage stay separate counts.
 
 The first [Solano November 2026 measure review](research/solano-2026-11-03.md) accounts for all 11 local measures in the official notice, correction and election index: nine tax/bond questions and two governance questions. Eight of nine revenue measures have complete defining instruments opened; eight have resolved certified outcomes. Winters Measure B still needs Yolo certification evidence, and Vacaville Measure V's opened county PDF omits the ordinance attachment. Benicia Measure Z won a majority but cannot operate because companion Measure Y failed. This is completeness against the named election indexes, not every charge in the county. The machine-readable register is `_data/coverage/solano-2026-11-03.json`; it does not promote failed or contingent proposals into active taxes.
 
-Next concrete tasks: retrieve V's missing Exhibit A, establish B's full certification, confirm implementation dates for approved O/P/X, then obtain collector actuals and attributable costs as those periods are reported. Dates of financial publications remain unknown unless sourced. Keep the business-license administration and property-tax apportionment gaps below open. Twelve existing Vacaville/Solano records now have verified Jurisdictional identity joins.
+Next concrete tasks: retrieve V's missing Exhibit A, establish B's full certification, confirm implementation dates for approved O/P/X, then obtain collector actuals and attributable costs as those periods are reported. Opened ACFR and adopted-budget dates are in the financial-publications register. A date that was not opened remains unknown. Keep the business-license administration and property-tax apportionment gaps below open. Twelve existing Vacaville/Solano records now have verified Jurisdictional identity joins.
 
 **Thread: one place, three documents, a picture of the stack.**
 Vacaville is the first place.
