@@ -1,0 +1,51 @@
+{
+  "agency": {
+    "name": "California State Controller's Office, Tax Administration Section",
+    "slug": "sco"
+  },
+  "authority": {
+    "citation": "Cal. Rev. & Tax. Code §13301 (Proposition 6, June 8, 1982)",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=13301"
+  },
+  "data_status": "partial",
+  "effective": {
+    "end": "1982-06-08"
+  },
+  "id": "california-inheritance-tax",
+  "jurisdiction": {
+    "level": "state",
+    "name": "California",
+    "slug": "california",
+    "state_abbr": "CA"
+  },
+  "name": "Inheritance Tax",
+  "notes": "Section 13301 prohibits the state and any political subdivision from imposing a gift, inheritance, succession, legacy, or estate tax on a transfer at death. Proposition 6 enacted that prohibition on June 8, 1982. The State Controller's Office still collects the inheritance tax for a death before that date. Section 13302 imposes a California estate tax equal to the federal credit for state death taxes on California property. The Controller states that credit ended January 1, 2005, and that no California estate tax return is required for a death on or after that date. No current rate or threshold is stated for a death today. The federal estate tax is a separate levy. Revenue collected has not yet been sourced.",
+  "rates": [
+    {
+      "applies_to": "a transfer at death on or after June 8, 1982",
+      "cap": null,
+      "kind": "other",
+      "value": null
+    }
+  ],
+  "revenue": null,
+  "revenue_year": null,
+  "slug": "inheritance-tax",
+  "sources": [
+    {
+      "name": "Cal. Rev. & Tax. Code §13301",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=13301"
+    },
+    {
+      "name": "Cal. Rev. & Tax. Code §13302",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=13302"
+    },
+    {
+      "name": "California State Controller's Office — California Estate Tax",
+      "url": "https://www.sco.ca.gov/ardtax_estate_tax.html"
+    }
+  ],
+  "status": "repealed",
+  "type": "inheritance",
+  "updated_at": "2027-01-01"
+}

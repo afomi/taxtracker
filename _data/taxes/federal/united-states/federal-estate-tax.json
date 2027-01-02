@@ -1,0 +1,52 @@
+{
+  "agency": {
+    "name": "Internal Revenue Service",
+    "slug": "irs"
+  },
+  "authority": {
+    "citation": "26 U.S.C. §2001",
+    "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleB-chap11-subchapA-partI-sec2001.htm"
+  },
+  "data_status": "partial",
+  "effective": {},
+  "id": "united-states-federal-estate-tax",
+  "jurisdiction": {
+    "level": "federal",
+    "name": "United States",
+    "slug": "united-states"
+  },
+  "name": "Federal Estate Tax",
+  "notes": "A tax on the transfer of the taxable estate of a decedent who is a U.S. citizen or resident. The tax is the excess of a tentative tax, computed on the taxable estate plus adjusted taxable gifts made after December 31, 1976, over the gift tax that would have been payable on those gifts using the rates in effect at death. The rate schedule runs from 18 percent of the first $10,000 to $345,800 plus 40 percent of the amount over $1,000,000. The IRS reduces the tax by the unified credit. The basic exclusion amount is $15,000,000 for a death in 2026 and $15,480,000 for a death in 2027. For a death in 2026, Form 706 is required when the gross estate plus adjusted taxable gifts and the specific exemption is more than $15,000,000, and the basic credit amount is $5,945,800. The instructions state that the tax is levied on the entire taxable estate, not on the share received by a particular beneficiary. Revenue collected has not yet been sourced.",
+  "rates": [
+    {
+      "applies_to": "tentative tax on the taxable estate plus adjusted taxable gifts, under 26 U.S.C. §2001(c)",
+      "cap": null,
+      "kind": "other",
+      "value": "18%–40%"
+    }
+  ],
+  "revenue": null,
+  "revenue_year": null,
+  "slug": "federal-estate-tax",
+  "sources": [
+    {
+      "name": "26 U.S.C. §2001",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleB-chap11-subchapA-partI-sec2001.htm"
+    },
+    {
+      "name": "IRS — Estate tax",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax"
+    },
+    {
+      "name": "IRS — What's new, estate and gift tax",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax"
+    },
+    {
+      "name": "IRS — Instructions for Form 706 (July 2026)",
+      "url": "https://www.irs.gov/instructions/i706"
+    }
+  ],
+  "status": "active",
+  "type": "estate",
+  "updated_at": "2027-01-01"
+}
