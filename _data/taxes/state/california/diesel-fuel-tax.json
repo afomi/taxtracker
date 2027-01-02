@@ -1,0 +1,45 @@
+{
+  "agency": {
+    "name": "California Department of Tax and Fee Administration (CDTFA)",
+    "slug": "cdtfa"
+  },
+  "authority": {
+    "citation": "Cal. Rev. & Tax. Code §60050 (Diesel Fuel Tax Law)",
+    "url": "https://cdtfa.ca.gov/lawguides/vol3/dftl/dftl-60050.html"
+  },
+  "data_status": "partial",
+  "effective": {},
+  "id": "california-diesel-fuel-tax",
+  "jurisdiction": {
+    "level": "state",
+    "name": "California",
+    "slug": "california",
+    "state_abbr": "CA"
+  },
+  "name": "Diesel Fuel Tax",
+  "notes": "A per-gallon excise tax. Section 60050 imposes 16 cents per gallon, plus 20 cents per gallon on and after November 1, 2017, and directs an annual July 1 adjustment by the change in the California Consumer Price Index. CDTFA states the adjusted rate as $0.482 per gallon for July 1, 2026 through June 30, 2027. The rate for July 1, 2025 through June 30, 2026 was $0.466. Sales tax on diesel is a separate levy: for the same period CDTFA states 13.00 percent plus applicable district taxes. Those district taxes differ by place and are not assigned here. The statewide gasoline excise is a separate record. Revenue collected has not yet been sourced.",
+  "rates": [
+    {
+      "applies_to": "each gallon of diesel fuel, July 1, 2026 through June 30, 2027",
+      "cap": null,
+      "kind": "amount",
+      "value": 0.482
+    }
+  ],
+  "revenue": null,
+  "revenue_year": null,
+  "slug": "diesel-fuel-tax",
+  "sources": [
+    {
+      "name": "CDTFA — Sales Tax Rates for Fuels (diesel rates by period)",
+      "url": "https://cdtfa.ca.gov/taxes-and-fees/sales-tax-rates-for-fuels.htm"
+    },
+    {
+      "name": "Cal. Rev. & Tax. Code §60050",
+      "url": "https://cdtfa.ca.gov/lawguides/vol3/dftl/dftl-60050.html"
+    }
+  ],
+  "status": "active",
+  "type": "excise",
+  "updated_at": "2027-01-01"
+}

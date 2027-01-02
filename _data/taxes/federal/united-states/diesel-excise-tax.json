@@ -1,0 +1,44 @@
+{
+  "agency": {
+    "name": "Internal Revenue Service",
+    "slug": "irs"
+  },
+  "authority": {
+    "citation": "26 U.S.C. §4081",
+    "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleD-chap32-subchapA-partIII-subpartA-sec4081.htm"
+  },
+  "data_status": "partial",
+  "effective": {},
+  "id": "united-states-diesel-excise-tax",
+  "jurisdiction": {
+    "level": "federal",
+    "name": "United States",
+    "slug": "united-states"
+  },
+  "name": "Diesel Fuel Excise Tax",
+  "notes": "Section 4081(a)(2)(A)(iii) sets 24.3 cents per gallon of diesel fuel or kerosene. Section 4081(a)(2)(B) adds 0.1 cent per gallon for the Leaking Underground Storage Tank Trust Fund. Publication 510 (December 2025) states the combined tax as $0.244 per gallon, imposed on removal, entry, or sale. Dyed diesel fuel and dyed kerosene are generally subject only to the 0.1-cent tax. After September 30, 2028, the 24.3-cent rate becomes 4.3 cents per gallon. A diesel-water fuel emulsion has a lower statutory rate and is not this amount. The rate does not vary by state or city. Revenue collected has not yet been sourced.",
+  "rates": [
+    {
+      "applies_to": "each gallon of diesel fuel or kerosene",
+      "cap": null,
+      "kind": "amount",
+      "value": 0.244
+    }
+  ],
+  "revenue": null,
+  "revenue_year": null,
+  "slug": "diesel-excise-tax",
+  "sources": [
+    {
+      "name": "26 U.S.C. §4081",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleD-chap32-subchapA-partIII-subpartA-sec4081.htm"
+    },
+    {
+      "name": "IRS Publication 510 (December 2025), Excise Taxes",
+      "url": "https://www.irs.gov/publications/p510"
+    }
+  ],
+  "status": "active",
+  "type": "excise",
+  "updated_at": "2027-01-01"
+}

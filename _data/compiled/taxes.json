@@ -1230,6 +1230,50 @@
       "slug": "irs"
     },
     "authority": {
+      "citation": "26 U.S.C. §4081",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleD-chap32-subchapA-partIII-subpartA-sec4081.htm"
+    },
+    "data_status": "partial",
+    "effective": {},
+    "id": "united-states-diesel-excise-tax",
+    "jurisdiction": {
+      "level": "federal",
+      "name": "United States",
+      "slug": "united-states"
+    },
+    "name": "Diesel Fuel Excise Tax",
+    "notes": "Section 4081(a)(2)(A)(iii) sets 24.3 cents per gallon of diesel fuel or kerosene. Section 4081(a)(2)(B) adds 0.1 cent per gallon for the Leaking Underground Storage Tank Trust Fund. Publication 510 (December 2025) states the combined tax as $0.244 per gallon, imposed on removal, entry, or sale. Dyed diesel fuel and dyed kerosene are generally subject only to the 0.1-cent tax. After September 30, 2028, the 24.3-cent rate becomes 4.3 cents per gallon. A diesel-water fuel emulsion has a lower statutory rate and is not this amount. The rate does not vary by state or city. Revenue collected has not yet been sourced.",
+    "rates": [
+      {
+        "applies_to": "each gallon of diesel fuel or kerosene",
+        "cap": null,
+        "kind": "amount",
+        "value": 0.244
+      }
+    ],
+    "revenue": null,
+    "revenue_year": null,
+    "slug": "diesel-excise-tax",
+    "sources": [
+      {
+        "name": "26 U.S.C. §4081",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleD-chap32-subchapA-partIII-subpartA-sec4081.htm"
+      },
+      {
+        "name": "IRS Publication 510 (December 2025), Excise Taxes",
+        "url": "https://www.irs.gov/publications/p510"
+      }
+    ],
+    "status": "active",
+    "type": "excise",
+    "updated_at": "2027-01-01"
+  },
+  {
+    "agency": {
+      "name": "Internal Revenue Service",
+      "slug": "irs"
+    },
+    "authority": {
       "citation": "26 U.S.C. §2001",
       "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleB-chap11-subchapA-partI-sec2001.htm"
     },
@@ -1318,6 +1362,50 @@
   },
   {
     "agency": {
+      "name": "Internal Revenue Service",
+      "slug": "irs"
+    },
+    "authority": {
+      "citation": "26 U.S.C. §4081",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleD-chap32-subchapA-partIII-subpartA-sec4081.htm"
+    },
+    "data_status": "partial",
+    "effective": {},
+    "id": "united-states-gasoline-excise-tax",
+    "jurisdiction": {
+      "level": "federal",
+      "name": "United States",
+      "slug": "united-states"
+    },
+    "name": "Gasoline Excise Tax",
+    "notes": "Section 4081(a)(2)(A)(i) sets 18.3 cents per gallon of gasoline other than aviation gasoline. Section 4081(a)(2)(B) adds 0.1 cent per gallon for the Leaking Underground Storage Tank Trust Fund. Publication 510 (December 2025) states the combined gasoline tax as $0.184 per gallon, imposed on removal, entry, or sale. The position holder is liable when gasoline is removed at the terminal rack. After September 30, 2028, the 18.3-cent rate becomes 4.3 cents per gallon. Aviation gasoline, diesel fuel, and the California gasoline excise are separate levies. The rate does not vary by state or city. Revenue collected has not yet been sourced.",
+    "rates": [
+      {
+        "applies_to": "each gallon of gasoline other than aviation gasoline",
+        "cap": null,
+        "kind": "amount",
+        "value": 0.184
+      }
+    ],
+    "revenue": null,
+    "revenue_year": null,
+    "slug": "gasoline-excise-tax",
+    "sources": [
+      {
+        "name": "26 U.S.C. §4081",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleD-chap32-subchapA-partIII-subpartA-sec4081.htm"
+      },
+      {
+        "name": "IRS Publication 510 (December 2025), Excise Taxes",
+        "url": "https://www.irs.gov/publications/p510"
+      }
+    ],
+    "status": "active",
+    "type": "excise",
+    "updated_at": "2027-01-01"
+  },
+  {
+    "agency": {
       "name": "Franchise Tax Board",
       "slug": "franchise-tax-board"
     },
@@ -1358,6 +1446,51 @@
     "status": "active",
     "type": "income",
     "updated_at": "2026-11-21"
+  },
+  {
+    "agency": {
+      "name": "California Department of Tax and Fee Administration (CDTFA)",
+      "slug": "cdtfa"
+    },
+    "authority": {
+      "citation": "Cal. Rev. & Tax. Code §60050 (Diesel Fuel Tax Law)",
+      "url": "https://cdtfa.ca.gov/lawguides/vol3/dftl/dftl-60050.html"
+    },
+    "data_status": "partial",
+    "effective": {},
+    "id": "california-diesel-fuel-tax",
+    "jurisdiction": {
+      "level": "state",
+      "name": "California",
+      "slug": "california",
+      "state_abbr": "CA"
+    },
+    "name": "Diesel Fuel Tax",
+    "notes": "A per-gallon excise tax. Section 60050 imposes 16 cents per gallon, plus 20 cents per gallon on and after November 1, 2017, and directs an annual July 1 adjustment by the change in the California Consumer Price Index. CDTFA states the adjusted rate as $0.482 per gallon for July 1, 2026 through June 30, 2027. The rate for July 1, 2025 through June 30, 2026 was $0.466. Sales tax on diesel is a separate levy: for the same period CDTFA states 13.00 percent plus applicable district taxes. Those district taxes differ by place and are not assigned here. The statewide gasoline excise is a separate record. Revenue collected has not yet been sourced.",
+    "rates": [
+      {
+        "applies_to": "each gallon of diesel fuel, July 1, 2026 through June 30, 2027",
+        "cap": null,
+        "kind": "amount",
+        "value": 0.482
+      }
+    ],
+    "revenue": null,
+    "revenue_year": null,
+    "slug": "diesel-fuel-tax",
+    "sources": [
+      {
+        "name": "CDTFA — Sales Tax Rates for Fuels (diesel rates by period)",
+        "url": "https://cdtfa.ca.gov/taxes-and-fees/sales-tax-rates-for-fuels.htm"
+      },
+      {
+        "name": "Cal. Rev. & Tax. Code §60050",
+        "url": "https://cdtfa.ca.gov/lawguides/vol3/dftl/dftl-60050.html"
+      }
+    ],
+    "status": "active",
+    "type": "excise",
+    "updated_at": "2027-01-01"
   },
   {
     "agency": {
@@ -1429,7 +1562,7 @@
       "state_abbr": "CA"
     },
     "name": "Motor Vehicle Fuel Tax (gasoline excise)",
-    "notes": "A per-gallon excise tax, adjusted each July 1 by the change in the California Consumer Price Index as the statute directs. The rate for July 2025 through June 2026 was $0.612 per gallon. Sales tax on fuel is a separate levy. Revenue collected has not yet been sourced.",
+    "notes": "A per-gallon excise tax, adjusted each July 1 by the change in the California Consumer Price Index as the statute directs. The rate for July 2025 through June 2026 was $0.612 per gallon. Sales tax on fuel is a separate levy, and CDTFA adds applicable district taxes that differ by place. The federal gasoline excise and the California diesel fuel tax are separate levies. Revenue collected has not yet been sourced.",
     "rates": [
       {
         "applies_to": "each gallon of gasoline, July 1, 2026 through June 30, 2027",
@@ -1453,7 +1586,7 @@
     ],
     "status": "active",
     "type": "excise",
-    "updated_at": "2026-10-02"
+    "updated_at": "2027-01-01"
   },
   {
     "agency": {

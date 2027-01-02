@@ -1,0 +1,44 @@
+{
+  "agency": {
+    "name": "Internal Revenue Service",
+    "slug": "irs"
+  },
+  "authority": {
+    "citation": "26 U.S.C. §4081",
+    "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleD-chap32-subchapA-partIII-subpartA-sec4081.htm"
+  },
+  "data_status": "partial",
+  "effective": {},
+  "id": "united-states-gasoline-excise-tax",
+  "jurisdiction": {
+    "level": "federal",
+    "name": "United States",
+    "slug": "united-states"
+  },
+  "name": "Gasoline Excise Tax",
+  "notes": "Section 4081(a)(2)(A)(i) sets 18.3 cents per gallon of gasoline other than aviation gasoline. Section 4081(a)(2)(B) adds 0.1 cent per gallon for the Leaking Underground Storage Tank Trust Fund. Publication 510 (December 2025) states the combined gasoline tax as $0.184 per gallon, imposed on removal, entry, or sale. The position holder is liable when gasoline is removed at the terminal rack. After September 30, 2028, the 18.3-cent rate becomes 4.3 cents per gallon. Aviation gasoline, diesel fuel, and the California gasoline excise are separate levies. The rate does not vary by state or city. Revenue collected has not yet been sourced.",
+  "rates": [
+    {
+      "applies_to": "each gallon of gasoline other than aviation gasoline",
+      "cap": null,
+      "kind": "amount",
+      "value": 0.184
+    }
+  ],
+  "revenue": null,
+  "revenue_year": null,
+  "slug": "gasoline-excise-tax",
+  "sources": [
+    {
+      "name": "26 U.S.C. §4081",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleD-chap32-subchapA-partIII-subpartA-sec4081.htm"
+    },
+    {
+      "name": "IRS Publication 510 (December 2025), Excise Taxes",
+      "url": "https://www.irs.gov/publications/p510"
+    }
+  ],
+  "status": "active",
+  "type": "excise",
+  "updated_at": "2027-01-01"
+}
